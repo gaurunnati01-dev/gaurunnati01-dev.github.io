@@ -42,7 +42,7 @@ const EXPERIENCE = [
     period: "2025 – 2026",
     role: "Full-Stack Developer Intern",
     org: "MOUTUPS",
-    status: "ACTIVE",
+    status: "COMPLETED",
     bullets: [
       "Shipped full-stack web features across React.js frontends and Node.js/Express REST backends in agile product sprints.",
       "Implemented authentication flows, role-based access guards, and cloud-hosted database schemas.",
@@ -53,7 +53,7 @@ const EXPERIENCE = [
     period: "2022 – 2026",
     role: "B.Tech Computer Science & Engineering",
     org: "Self-Directed Fullstack & AI Systems (2023–2025 Intensive)",
-    status: "ACTIVE",
+    status: "COMPLETED",
     bullets: [
       "Built and deployed production-facing applications across React/Next.js, Node.js, Python ML pipelines, and browser computer vision.",
       "Focused on practical engineering constraints: zero-cost cloud hosting, latency trade-offs, and automated GitHub CI workflows.",

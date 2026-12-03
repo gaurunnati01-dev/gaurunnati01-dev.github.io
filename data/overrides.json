@@ -1,38 +1,54 @@
 {
   "pinned": [
     {
-      "repo": "gaurunnati01-dev/aura-sync-music-player",
-      "title": "Aura — Mood-Based Music Player",
+      "repo": "gaurunnati01-dev/face-expression-detector-music-player",
+      "title": "Aura Sync — Face Expression Detector & AI Music Player",
       "rank": 1,
-      "repoUrl": "source private",
+      "repoUrl": "https://github.com/gaurunnati01-dev/face-expression-detector-music-player",
       "liveUrl": "https://aura-sync-music-player.onrender.com/",
       "image": "/images/projects/aura-sync-music-player.png",
-      "stack": ["JavaScript", "face-api.js", "MediaPipe Hands", "Socket.IO", "HTML5/CSS3", "Render"],
+      "stack": [
+        "Node.js",
+        "Express 5",
+        "Socket.IO",
+        "face-api.js",
+        "Gemini AI",
+        "MongoDB",
+        "EJS"
+      ],
       "fde": {
-        "tagline": "Aura — Mood-Based Music Player (live on Render; source private).",
-        "problem": "[B] Live DOM exposes a Mood Scanner & Auto-Sync player ('Sync music to mood', 'Open Camera'), mood stations (Happy, Melancholy, Chill, Party, Intense, Devotional), genre filters, and a 'Music Companion' chat drawer.",
-        "constraints": "[A] Hosted on Render (aura-sync-music-player.onrender.com). Browser-based MediaPipe Hands (@mediapipe/hands@0.4.1646424915) and face-api.min.js. [C] Private repo — lockfile and backend constraints not documented.",
-        "build": "[B] Observed live scripts: /scripts/main.js, /scripts/player.js, /scripts/dj-chat.js, /scripts/detector.js, /scripts/gesture.detector.js, /vendor/face-api.min.js, /socket.io/socket.io.js, and /styles/app.css.",
-        "measure": "[C] Not measured — no formal benchmarks. Live URL returned HTTP 200 OK.",
-        "limitations": "[C] Source repository is private — code-level defect audit not possible.",
+        "tagline": "Full-stack MVC AI music player using browser webcam expression detection and Socket.IO AI DJ radio.",
+        "problem": "[A] Curating mood-aligned music dynamically without streaming raw webcam frames off-device or crashing when external DB/AI keys are absent.",
+        "constraints": "[A] Hosted on Render free tier (render.yaml, health check /health). Runs face-api.js weights locally from /public/models (zero CDN reliance) and uses automatic in-memory fallback when MONGODB_URI is unavailable.",
+        "build": "[A] Built MVC Express 5 + EJS app (server.js, src/app.js), JWT + bcryptjs auth with guest demo mode, browser facial/gesture tracking (detector.js, gesture.detector.js), Web Audio visualizer (player.js), and Socket.IO @google/genai AI DJ Lounge (dj-chat.js).",
+        "measure": "[A] Live Render URL returns HTTP 200 OK; includes 6-endpoint smoke verifier (test-endpoints.js for /, /api/music/preview, /search, /explore, /mood/sad).",
+        "limitations": "[A] Render free-tier instances cold-start after inactivity; webcam detection requires explicit browser media permission.",
         "deploymentStatus": "SHIPPED"
       }
     },
     {
       "repo": "gaurunnati01-dev/my-3d-portfolio",
-      "title": "my-3d-portfolio",
+      "title": "Interactive 3D Developer Portfolio (my-3d-portfolio)",
       "rank": 2,
       "repoUrl": "https://github.com/gaurunnati01-dev/my-3d-portfolio",
       "liveUrl": "https://my-3d-portfolio-blond.vercel.app",
       "image": "/images/projects/my-3d-portfolio.jpg",
-      "stack": ["React 19", "Three.js", "@react-three/fiber", "@react-three/drei", "GSAP", "Tailwind CSS v4", "Lenis"],
+      "stack": [
+        "React 19",
+        "Three.js",
+        "@react-three/fiber",
+        "@react-three/drei",
+        "GSAP",
+        "Lenis",
+        "Tailwind CSS v4"
+      ],
       "fde": {
-        "tagline": "3D Awwwards-Level Developer Portfolio built with React, GSAP, Three.js, and TailwindCSS.",
-        "problem": "[A] \"This is a fully animated, interactive, 3D developer portfolio designed to impress clients, recruiters, and hiring managers.\" — README.md. Commit history: <30% causal reasoning commits (1/33 qualifying).",
-        "constraints": "[A] Pinned in package.json: react ^19.1.0, three ^0.176.0, @react-three/fiber ^9.1.2, @react-three/drei ^10.0.8, gsap ^3.13.0, lenis ^1.3.4, tailwindcss ^4.1.7. Hosted on Vercel (my-3d-portfolio-blond.vercel.app).",
-        "build": "[A] Implemented src/App.jsx with ReactLenis smooth scroll, useProgress loading gate, and 8 sections: Navbar, Hero, ServiceSummary, Services, About, Works, ContactSummary, Contact (plus Planet, Marquee, AnimatedHeaderSection, AnimatedTextLines).",
-        "measure": "[C] Not measured — no formal benchmarks. Zero test files in repository; live URL returned HTTP 200 OK.",
-        "limitations": "[A] Zero test files and no CI/CD workflow in repository. Commit hygiene is informal across 33 commits (messages describe what changed, not why).",
+        "tagline": "3D developer portfolio with interactive Three.js planetary sphere, GSAP ScrollTrigger choreography, and fluid responsiveness.",
+        "problem": "[A] Presenting interactive 3D UI scenes smoothly across mobile and desktop viewports without layout overflow or stuck asset preloaders.",
+        "constraints": "[A] Pinned in package.json: react ^19.1.0, three ^0.176.0, @react-three/fiber ^9.1.2, @react-three/drei ^10.0.8, gsap ^3.13.0, lenis ^1.3.4, tailwindcss ^4.1.7. Hosted on Vercel from personal/unnati-gaur branch.",
+        "build": "[A] Implemented ReactLenis smooth scroll, 2.5s loader fallback timer, GSAP ScrollTrigger registration across Hero, ServiceSummary, Services, About, Works, ContactSummary, Contact, and Three.js Planet hero.",
+        "measure": "[A] Live Vercel URL returns HTTP 200 OK; Vite production build exits 0 with 0 compilation errors.",
+        "limitations": "[A] Heavy Three.js bundle (~1.39 MB unsplit JS) and no automated test suite yet.",
         "deploymentStatus": "SHIPPED"
       }
     },
@@ -41,16 +57,23 @@
       "title": "Self-Updating FDE Portfolio Engine",
       "rank": 3,
       "repoUrl": "https://github.com/gaurunnati01-dev/gaurunnati01-dev.github.io",
-      "liveUrl": null,
-      "stack": ["Next.js 15", "React 19", "Tailwind CSS v4", "GitHub Actions", "GitHub REST API", "Groq Llama 3.3 70B"],
+      "liveUrl": "https://gaurunnati01-dev.github.io/",
+      "stack": [
+        "Next.js 15",
+        "React 19",
+        "TypeScript",
+        "Tailwind CSS v4",
+        "GitHub Actions",
+        "Groq Llama 3.3 70B"
+      ],
       "fde": {
-        "tagline": "Static-export Next.js portfolio with CI-time GitHub REST API ingestion and SHA-keyed caching.",
-        "problem": "[A] Automated static portfolio system built to pull public GitHub repositories via GitHub Actions and summarize READMEs with hard fallback immunity.",
-        "constraints": "[A] Free-tier only: GitHub Pages (output: 'export'), GitHub Actions (GITHUB_TOKEN 1,000 req/hr), Groq free tier (2,500-char README cap, 15s timeout), zero client-side secrets.",
-        "build": "[A] Implemented scripts/ingest-repos.mjs (SHA cache in data/cache.json, Groq Llama 3.3 70B + fallback cascade), .github/workflows/deploy-portfolio.yml (AUTO-DEPLOY via GitHub Actions), and single-page Next.js UI.",
-        "measure": "[A] 5/5 tests passing in scripts/ingest-repos.test.mjs (node --test); Next.js static export builds cleanly (103 kB First Load JS); tsc --noEmit passes with 0 errors.",
-        "limitations": "[A] Live GitHub Pages URL currently returns HTTP 404 (pending initial push). Relies on public GitHub API visibility; repos without descriptive READMEs fall back to raw repo descriptions.",
-        "deploymentStatus": "BUILDING — deploy in progress."
+        "tagline": "CI-automated Next.js static export that ingests GitHub repos with commit-SHA caching and Groq fallbacks.",
+        "problem": "[A] Static developer portfolios go stale unless repo ingestion and summarization run automatically in CI without leaking API keys or failing on rate limits.",
+        "constraints": "[A] Free-tier only: GitHub Pages (output: 'export'), GitHub Actions (GITHUB_TOKEN 1,000 req/hr), Groq Llama 3.3 free tier (2,500-char README cap, 15s timeout), zero client-side secrets.",
+        "build": "[A] Built scripts/ingest-repos.mjs (SHA cache in data/cache.json, schema validation + 3-tier deterministic fallback), .github/workflows/deploy-portfolio.yml, smoke/secret gates, and single-page Next.js UI.",
+        "measure": "[A] 5/5 tests passing in scripts/ingest-repos.test.mjs (node --test); Next.js static export builds cleanly (103 kB First Load JS); 0 TypeScript errors.",
+        "limitations": "[A] Public REST ingestion only sees public repositories automatically; private repos require explicit entries in data/overrides.json.",
+        "deploymentStatus": "SHIPPED"
       }
     },
     {
@@ -60,14 +83,47 @@
       "repoUrl": "https://github.com/gaurunnati01-dev/UI-clone-of-rejouice-",
       "liveUrl": "https://rejouice-six.vercel.app",
       "image": "/images/projects/rejouice-clone.png",
-      "stack": ["React 19", "TypeScript", "Vite 6", "Tailwind CSS v4", "GSAP", "Lenis", "SplitType"],
+      "stack": [
+        "React 19",
+        "TypeScript",
+        "Vite 6",
+        "Tailwind CSS v4",
+        "GSAP",
+        "Lenis",
+        "SplitType"
+      ],
       "fde": {
-        "tagline": "Editorial interaction & motion clone of rejouice.com built across 12 reasoned commits with royalty-free media.",
-        "problem": "[A] \"chore: scaffold vite+react+ts because the existing repo has no build system\" — commit e1a0893, 2026-12-03; \"feat: add horizontal-scroll project section because the original site forces scroll direction change to reveal work\" — commit 4b83fdc, 2026-12-03.",
-        "constraints": "[A] \"fix: reduce hero video size to avoid 3MB+ payload on mobile\" — commit 7008c49, 2026-12-03. Copyrighted original site media replaced with Mixkit video (1.09 MB) and Unsplash/Picsum images; zero paid GSAP plugins (uses SplitType).",
-        "build": "[A] Built 10 signature interactions: full-bleed Mixkit video hero, rAF mix-blend custom cursor, Lenis smooth scroll, SplitType+GSAP ScrollTrigger text reveal, scroll-reversing marquee, clip-path curtains, pinned horizontal project track, full-screen menu overlay, GSAP snap counters, and editorial footer.",
-        "measure": "[A] Live Vercel URL (rejouice-six.vercel.app) returns HTTP 200 OK; tsc -b && vite build outputs 390.91 kB JS (131.00 kB gzipped); hero video downsized from 5.14 MB to 1.09 MB. Zero automated tests.",
-        "limitations": "[A] Documented in README.md: no WebGL shader passes, mobile horizontal-pin touch ergonomics are simplified, and project entries are statically typed without CMS backing (plus 0 test files).",
+        "tagline": "Strict TypeScript interaction & motion study reproducing agency scroll choreography with royalty-free media.",
+        "problem": "[A] Rebuilding kinetic typography reveals, clip-path curtains, and pinned horizontal tracks smoothly under strict TypeScript without proprietary paid GSAP plugins.",
+        "constraints": "[A] Replaced copyrighted assets with a 1.09 MB Mixkit hero video and royalty-free Unsplash/Picsum imagery; zero paid plugins (uses SplitType + ScrollTrigger).",
+        "build": "[A] Engineered document.fonts.ready ScrollTrigger refresh hooks, Lenis smooth scroll, scroll-reversing marquee, pinned horizontal project track, full-screen menu overlay, and GSAP snap counters.",
+        "measure": "[A] Live Vercel URL (rejouice-six.vercel.app) returns HTTP 200 OK; tsc -b && vite build outputs 391.80 kB JS (131.30 kB gzipped) with 0 TypeScript errors.",
+        "limitations": "[A] No WebGL post-processing passes and 0 automated unit tests in repository.",
+        "deploymentStatus": "SHIPPED"
+      }
+    },
+    {
+      "repo": "gaurunnati01-dev/management-system-in-small-group",
+      "title": "Pravāha — Team & Task Management System",
+      "rank": 5,
+      "repoUrl": "https://github.com/gaurunnati01-dev/management-system-in-small-group",
+      "liveUrl": null,
+      "image": "/images/projects/task-management.png",
+      "stack": [
+        "React 19",
+        "Vite",
+        "Tailwind CSS",
+        "Node.js",
+        "Express",
+        "JWT RBAC"
+      ],
+      "fde": {
+        "tagline": "Role-based team workflow portal unifying task delegation, leave accounting, blocker tracking, and shared docs.",
+        "problem": "[A] Replacing fragmented spreadsheet tracking for small high-accountability teams with a unified workflow engine and object-level access enforcement.",
+        "constraints": "[A] Zero external paid auth/DB services required; 4-layer authorization guardrails protecting against BOLA/IDOR (OWASP API #1).",
+        "build": "[A] Implemented finite-state Task workflow (DRAFT -> ASSIGNED -> IN_PROGRESS -> SUBMITTED -> COMPLETED), Leaves & Permits, Issues & Blockers, Shared Documents hub, and warm editorial Fraunces/Inter UI.",
+        "measure": "[A] Frontend Vite build compiles cleanly (6.92 kB gzipped CSS, 87.90 kB gzipped JS); verified rendered homepage screenshot locally.",
+        "limitations": "[A] Not currently hosted on a public live URL; Postgres Row-Level Security (Layer 4 RLS) documented as deferred from JSON/local adapter.",
         "deploymentStatus": "SHIPPED"
       }
     }
@@ -77,6 +133,8 @@
     "gaurunnati01-dev",
     "it-s-me",
     "demo-portfolio",
-    "locomotive-scroll-website"
+    "locomotive-scroll-website",
+    "MobileApp",
+    "GTA-5-landing-page"
   ]
 }

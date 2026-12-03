@@ -15,7 +15,7 @@ This system cleanly separates three distinct GitHub repositories so build artifa
 | :--- | :--- | :--- | :--- |
 | **`gaurunnati01-dev/gaurunnati01-dev.github.io`** | Primary portfolio application (Next.js static export + GitHub Actions CI + `data/cache.json` + `data/overrides.json` + `RUNBOOK.md`) | GitHub Pages (root URL: `https://gaurunnati01-dev.github.io/`) | **ACTIVE — Primary Target** |
 | **`gaurunnati01-dev/gaurunnati01-dev`** | Special GitHub Profile repository containing **only** `README.md` rendered on `github.com/gaurunnati01-dev`. Separate deliverable; never merged with Pages build files. | GitHub Profile Renderer | **ACTIVE — Profile Front Door** |
-| **`gaurunnati01-dev/it-s-me`** | Legacy Vite + React Three.js portfolio (previously on Vercel). Deprecated cleanly by leaving a single static meta-refresh `index.html` pointing to `https://gaurunnati01-dev.github.io/` and archiving the repository. | GitHub (Archived) | **DEPRECATED / REDIRECT** |
+| **`gaurunnati01-dev/it-s-me`** | Interactive React + Three.js companion portfolio showcasing full project catalog and visual explorations. | Vite / React Static App | **ACTIVE — Interactive Portfolio** |
 
 ---
 
@@ -186,7 +186,7 @@ Every project card rendered on the portfolio **must** present all 6 evidence sec
 5. **What It Does Badly (Limitations):** Candid known failure modes, scaling limits, or UX compromises.
 6. **Deployment Status:** Explicit status tag (`SHIPPED`, `ACTIVE`, `BUILDING`) + live URL and/or repository link.
 
-**Anti-Hallucination Policy:** Groq is explicitly instructed never to invent benchmark numbers not present in a repo's README. Curated flagship projects (including *Aura — Mood-Based Music Player*, *UPI Fraud Detection System*, *Role-Based Task Management System*, and this *Self-Updating Portfolio Engine*) use `data/overrides.json` to preserve human-verified metrics and honest limitations alongside auto-discovered GitHub repositories.
+**Anti-Hallucination Policy:** Groq is explicitly instructed never to invent benchmark numbers not present in a repo's README. Curated flagship projects (including *Aura Sync (`face-expression-detector-music-player`)*, *my-3d-portfolio*, *Self-Updating FDE Portfolio Engine*, *REJOUICE®*, and *Pravāha (`management-system-in-small-group`)*) use `data/overrides.json` to preserve human-verified metrics and honest limitations alongside auto-discovered GitHub repositories.
 
 ---
 
