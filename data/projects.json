@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T18:21:36.176Z",
+  "generatedAt": "2026-12-03T18:23:57.126Z",
   "owner": "gaurunnati01-dev",
   "metrics": {
     "reposScanned": 4,
@@ -7,7 +7,7 @@
     "groqCalls": 0,
     "fallbacks": 4,
     "githubApiAvailable": true,
-    "durationMs": 4835
+    "durationMs": 2796
   },
   "projects": [
     {
@@ -26,7 +26,7 @@
         "MongoDB",
         "EJS"
       ],
-      "pushedAt": "2026-12-03T18:21:36.176Z",
+      "pushedAt": "2026-12-03T18:23:57.126Z",
       "latestSha": "curated-manifest",
       "summarySource": "verified-override",
       "fde": {
@@ -54,7 +54,7 @@
         "cobe",
         "Tailwind CSS v4"
       ],
-      "pushedAt": "2026-12-03T18:21:36.176Z",
+      "pushedAt": "2026-12-03T18:23:57.126Z",
       "latestSha": "curated-manifest",
       "summarySource": "verified-override",
       "fde": {
@@ -140,7 +140,7 @@
         "Express",
         "JWT RBAC"
       ],
-      "pushedAt": "2026-12-03T18:21:36.176Z",
+      "pushedAt": "2026-12-03T18:23:57.126Z",
       "latestSha": "curated-manifest",
       "summarySource": "verified-override",
       "fde": {
@@ -168,7 +168,7 @@
         "React Slick",
         "Axios"
       ],
-      "pushedAt": "2026-12-03T18:21:36.176Z",
+      "pushedAt": "2026-12-03T18:23:57.126Z",
       "latestSha": "curated-manifest",
       "summarySource": "verified-override",
       "fde": {
@@ -195,7 +195,7 @@
         "GSAP",
         "Remix Icon"
       ],
-      "pushedAt": "2026-12-03T18:21:36.176Z",
+      "pushedAt": "2026-12-03T18:23:57.126Z",
       "latestSha": "curated-manifest",
       "summarySource": "verified-override",
       "fde": {
@@ -249,7 +249,7 @@
         "GitHub Actions",
         "Groq Llama 3.3 70B"
       ],
-      "pushedAt": "2026-12-03T18:21:36.176Z",
+      "pushedAt": "2026-12-03T18:23:57.126Z",
       "latestSha": "curated-manifest",
       "summarySource": "verified-override",
       "fde": {
@@ -300,7 +300,7 @@
         "Tailwind CSS",
         "HTML5"
       ],
-      "pushedAt": "2026-12-03T18:21:36.176Z",
+      "pushedAt": "2026-12-03T18:23:57.126Z",
       "latestSha": "curated-manifest",
       "summarySource": "verified-override",
       "fde": {
@@ -327,7 +327,7 @@
         "Scikit-Learn",
         "SHAP"
       ],
-      "pushedAt": "2026-12-03T18:21:36.176Z",
+      "pushedAt": "2026-12-03T18:23:57.126Z",
       "latestSha": "curated-manifest",
       "summarySource": "verified-override",
       "fde": {
