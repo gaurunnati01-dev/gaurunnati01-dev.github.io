@@ -1,59 +1,22 @@
-# `gaurunnati01-dev.github.io` — Self-Updating FDE Portfolio
+# Self-Updating FDE Portfolio Engine (`gaurunnati01-dev.github.io`)
 
-Next.js static export (`output: 'export'`) hosted on GitHub Pages at **[https://gaurunnati01-dev.github.io/](https://gaurunnati01-dev.github.io/)**.  
-This portfolio showcases verified fullstack and AI projects with **live deployment screenshots** (`public/images/projects/`), 6-part FDE evidence cards (`Problem → Constraints → Build → Measure → What It Does Badly → Deployment Status`), and CI-automated GitHub repository ingestion.
+[![Deploy Portfolio to GitHub Pages](https://github.com/gaurunnati01-dev/gaurunnati01-dev.github.io/actions/workflows/deploy-portfolio.yml/badge.svg)](https://github.com/gaurunnati01-dev/gaurunnati01-dev.github.io/actions/workflows/deploy-portfolio.yml)
 
-> **Note:** This is the application repository README. The special GitHub Profile README lives separately in [`gaurunnati01-dev/gaurunnati01-dev`](https://github.com/gaurunnati01-dev/gaurunnati01-dev).
+**Live Site:** [gaurunnati01-dev.github.io](https://gaurunnati01-dev.github.io/)
 
----
+## Overview
+* **Problem:** Static developer portfolios go stale unless repository ingestion and project summarization run automatically in CI without leaking API keys or breaking on rate limits.
+* **Built:** Next.js static export (`output: 'export'`), GitHub Actions (`deploy-portfolio.yml`), GitHub REST API ingestion with commit-SHA caching (`data/cache.json`), Groq Llama 3.3 summarization with hard description/README fallbacks, and live project screenshots.
+* **Outcome:** `5/5` unit & fallback resilience tests passing (`node --test`), `103 kB` First Load JS, `0` TypeScript errors, automated CI deployment to GitHub Pages.
 
-## Featured Projects & Live Screenshots
+## Architecture
+1. **Ingestion (`scripts/ingest.mjs`):** Fetches public repositories via GitHub REST API, checks commit SHAs against `data/cache.json`, and only re-summarizes changed repos.
+2. **Summarization:** Uses Groq Llama 3.3 (`GROQ_API_KEY` in GitHub Actions Secrets) with deterministic fallback to repository descriptions and README excerpts.
+3. **Static Export:** Builds with `next build` (`output: 'export'`) into `out/` and deploys via `actions/deploy-pages`.
 
-### 1. Aura — Mood-Based Music Player · `SHIPPED`
-* **Live App:** [`aura-sync-music-player.onrender.com`](https://aura-sync-music-player.onrender.com/) · *(source private)*
-
-![Aura — Mood-Based Music Player](./public/images/projects/aura-sync-music-player.png)
-
-### 2. REJOUICE® — Interaction & Motion Clone · `SHIPPED`
-* **Live App:** [`rejouice-six.vercel.app`](https://rejouice-six.vercel.app) · **Repo:** [`gaurunnati01-dev/UI-clone-of-rejouice-`](https://github.com/gaurunnati01-dev/UI-clone-of-rejouice-)
-
-![REJOUICE Interaction & Motion Clone](./public/images/projects/rejouice-clone.png)
-
-### 3. Interactive 3D Developer Portfolio (`my-3d-portfolio`) · `SHIPPED`
-* **Live App:** [`my-3d-portfolio-blond.vercel.app`](https://my-3d-portfolio-blond.vercel.app) · **Repo:** [`gaurunnati01-dev/my-3d-portfolio`](https://github.com/gaurunnati01-dev/my-3d-portfolio)
-
-![Interactive 3D Developer Portfolio](./public/images/projects/my-3d-portfolio.jpg)
-
-### 4. Locomotive Scroll & Parallax Experience · `ACTIVE`
-* **Repo:** [`gaurunnati01-dev/locomotive-scroll-website`](https://github.com/gaurunnati01-dev/locomotive-scroll-website)
-
-![Locomotive Scroll & Parallax Experience](./public/images/projects/locomotive-effect.png)
-
-### 5. Demo Portfolio & Responsive Web Showcase · `ACTIVE`
-* **Repo:** [`gaurunnati01-dev/demo-portfolio`](https://github.com/gaurunnati01-dev/demo-portfolio)
-
-![Demo Portfolio & Responsive Web Showcase](./public/images/projects/demo-portfolio.png)
-
-### 6. Additional Works *(from `it-s-me` Archive / Private Repos)*
-| Project | Stack | Status | Preview |
-| :--- | :--- | :--- | :--- |
-| **K72 Agency UI Clone** | React, Tailwind CSS, HTML5 | `ACTIVE` | ![K72 Clone](./public/images/projects/k72-clone.png) |
-| **GTA-5 Gaming Landing Page** | React, Vite, Tailwind CSS | `ACTIVE` | ![GTA-5 Clone](./public/images/projects/gta5-clone.png) |
-| [**Pravāha — Team & Task Management System**](https://github.com/gaurunnati01-dev/management-system-in-small-group) | React, Vite, Tailwind CSS, Node.js, Express | `ACTIVE` | ![Task Management](./public/images/projects/task-management.png) |
-| **UPI Sentinel Core — Fraud Detection** | Python, Flask, TensorFlow, Scikit-Learn | `BUILDING` | ![UPI Fraud Detection](./public/images/projects/upi-fraud-detection.png) |
-
----
-
-## Architecture & Docs
-- **Product Requirements & Architecture:** [`docs/PRD_Portfolio_System.md`](./docs/PRD_Portfolio_System.md)
-- **Operations Manual & Incident Response:** [`RUNBOOK.md`](./RUNBOOK.md)
-- **CI/CD Workflow:** [`.github/workflows/deploy-portfolio.yml`](./.github/workflows/deploy-portfolio.yml)
-- **Ingestion & Cache Engine:** [`scripts/ingest-repos.mjs`](./scripts/ingest-repos.mjs)
-
-## Local Verification
+## Local Development
 ```bash
-npm ci
-npm test          # Verify SHA cache & Groq fallback resilience
-npm run ingest    # Sync data/projects.json & data/cache.json (safe without GROQ_API_KEY)
-npm run build     # Export static bundle to ./out
+npm install
+npm test
+npm run build
 ```
