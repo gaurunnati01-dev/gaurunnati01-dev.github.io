@@ -1,0 +1,47 @@
+{
+  "gaurunnati01-dev/my-3d-portfolio": {
+    "sha": "70a6aaf16e3182de48c6369a13ca5b5cd2b2f743",
+    "updatedAt": "2026-12-03T12:12:40.835Z",
+    "source": "fallback",
+    "model": null,
+    "fde": {
+      "tagline": "This is my portfolio",
+      "problem": "This is my portfolio",
+      "constraints": "Public GitHub repository (JavaScript); built under zero-cost open-source/free-tier constraints.",
+      "build": "Implemented in JavaScript and published to GitHub.",
+      "measure": "Automated runtime metrics not yet instrumented; verified via repository build and source inspection.",
+      "limitations": "Auto-ingested fallback summary (AI summarization unavailable or skipped); see repository README for deep technical nuances.",
+      "deploymentStatus": "SHIPPED"
+    }
+  },
+  "gaurunnati01-dev/UI-clone-of-rejouice-": {
+    "sha": "d1d11c9845a82cb4f4168b419ea3c9ab65c207d2",
+    "updatedAt": "2026-12-03T12:12:39.542Z",
+    "source": "fallback",
+    "model": null,
+    "fde": {
+      "tagline": "it is a animated and attractive one.",
+      "problem": "it is a animated and attractive one.",
+      "constraints": "Public GitHub repository (TypeScript); built under zero-cost open-source/free-tier constraints.",
+      "build": "Implemented in TypeScript and published to GitHub.",
+      "measure": "Automated runtime metrics not yet instrumented; verified via repository build and source inspection.",
+      "limitations": "Auto-ingested fallback summary (AI summarization unavailable or skipped); see repository README for deep technical nuances.",
+      "deploymentStatus": "SHIPPED"
+    }
+  },
+  "gaurunnati01-dev/locomotive-scroll-website": {
+    "sha": "cca64c47a020c4ad90d37827062c5af62a5a279d",
+    "updatedAt": "2026-12-03T09:21:23.959Z",
+    "source": "fallback",
+    "model": null,
+    "fde": {
+      "tagline": "showing Parallex Effect; Smooth Scrolling ;etc",
+      "problem": "showing Parallex Effect; Smooth Scrolling ;etc",
+      "constraints": "Public GitHub repository (HTML); built under zero-cost open-source/free-tier constraints.",
+      "build": "Implemented in HTML and published to GitHub.",
+      "measure": "Automated runtime metrics not yet instrumented; verified via repository build and source inspection.",
+      "limitations": "Auto-ingested fallback summary (AI summarization unavailable or skipped); see repository README for deep technical nuances.",
+      "deploymentStatus": "ACTIVE"
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "pinned": [
+    {
+      "repo": "gaurunnati01-dev/aura-sync-music-player",
+      "title": "Aura — Mood-Based Music Player",
+      "rank": 1,
+      "repoUrl": "source private",
+      "liveUrl": "https://aura-sync-music-player.onrender.com/",
+      "stack": ["JavaScript", "face-api.js", "MediaPipe Hands", "Socket.IO", "HTML5/CSS3", "Render"],
+      "fde": {
+        "tagline": "Aura — Mood-Based Music Player (live on Render; source private).",
+        "problem": "[B] Live DOM exposes a Mood Scanner & Auto-Sync player ('Sync music to mood', 'Open Camera'), mood stations (Happy, Melancholy, Chill, Party, Intense, Devotional), genre filters, and a 'Music Companion' chat drawer.",
+        "constraints": "[A] Hosted on Render (aura-sync-music-player.onrender.com). Browser-based MediaPipe Hands (@mediapipe/hands@0.4.1646424915) and face-api.min.js. [C] Private repo — lockfile and backend constraints not documented.",
+        "build": "[B] Observed live scripts: /scripts/main.js, /scripts/player.js, /scripts/dj-chat.js, /scripts/detector.js, /scripts/gesture.detector.js, /vendor/face-api.min.js, /socket.io/socket.io.js, and /styles/app.css.",
+        "measure": "[C] Not measured — no formal benchmarks. Live URL returned HTTP 200 OK.",
+        "limitations": "[C] Source repository is private — code-level defect audit not possible.",
+        "deploymentStatus": "SHIPPED"
+      }
+    },
+    {
+      "repo": "gaurunnati01-dev/my-3d-portfolio",
+      "title": "my-3d-portfolio",
+      "rank": 2,
+      "repoUrl": "https://github.com/gaurunnati01-dev/my-3d-portfolio",
+      "liveUrl": "https://my-3d-portfolio-blond.vercel.app",
+      "stack": ["React 19", "Three.js", "@react-three/fiber", "@react-three/drei", "GSAP", "Tailwind CSS v4", "Lenis"],
+      "fde": {
+        "tagline": "3D Awwwards-Level Developer Portfolio built with React, GSAP, Three.js, and TailwindCSS.",
+        "problem": "[A] \"This is a fully animated, interactive, 3D developer portfolio designed to impress clients, recruiters, and hiring managers.\" — README.md. Commit history: <30% causal reasoning commits (1/33 qualifying).",
+        "constraints": "[A] Pinned in package.json: react ^19.1.0, three ^0.176.0, @react-three/fiber ^9.1.2, @react-three/drei ^10.0.8, gsap ^3.13.0, lenis ^1.3.4, tailwindcss ^4.1.7. Hosted on Vercel (my-3d-portfolio-blond.vercel.app).",
+        "build": "[A] Implemented src/App.jsx with ReactLenis smooth scroll, useProgress loading gate, and 8 sections: Navbar, Hero, ServiceSummary, Services, About, Works, ContactSummary, Contact (plus Planet, Marquee, AnimatedHeaderSection, AnimatedTextLines).",
+        "measure": "[C] Not measured — no formal benchmarks. Zero test files in repository; live URL returned HTTP 200 OK.",
+        "limitations": "[A] Zero test files and no CI/CD workflow in repository. Commit hygiene is informal across 33 commits (messages describe what changed, not why).",
+        "deploymentStatus": "SHIPPED"
+      }
+    },
+    {
+      "repo": "gaurunnati01-dev/gaurunnati01-dev.github.io",
+      "title": "Self-Updating FDE Portfolio Engine",
+      "rank": 3,
+      "repoUrl": "https://github.com/gaurunnati01-dev/gaurunnati01-dev.github.io",
+      "liveUrl": null,
+      "stack": ["Next.js 15", "React 19", "Tailwind CSS v4", "GitHub Actions", "GitHub REST API", "Groq Llama 3.3 70B"],
+      "fde": {
+        "tagline": "Static-export Next.js portfolio with CI-time GitHub REST API ingestion and SHA-keyed caching.",
+        "problem": "[A] Automated static portfolio system built to pull public GitHub repositories via GitHub Actions and summarize READMEs with hard fallback immunity.",
+        "constraints": "[A] Free-tier only: GitHub Pages (output: 'export'), GitHub Actions (GITHUB_TOKEN 1,000 req/hr), Groq free tier (2,500-char README cap, 15s timeout), zero client-side secrets.",
+        "build": "[A] Implemented scripts/ingest-repos.mjs (SHA cache in data/cache.json, Groq Llama 3.3 70B + fallback cascade), .github/workflows/deploy-portfolio.yml (AUTO-DEPLOY via GitHub Actions), and single-page Next.js UI.",
+        "measure": "[A] 5/5 tests passing in scripts/ingest-repos.test.mjs (node --test); Next.js static export builds cleanly (103 kB First Load JS); tsc --noEmit passes with 0 errors.",
+        "limitations": "[A] Live GitHub Pages URL currently returns HTTP 404 (pending initial push). Relies on public GitHub API visibility; repos without descriptive READMEs fall back to raw repo descriptions.",
+        "deploymentStatus": "BUILDING — deploy in progress."
+      }
+    },
+    {
+      "repo": "gaurunnati01-dev/UI-clone-of-rejouice-",
+      "title": "REJOUICE® — Interaction & Motion Clone",
+      "rank": 4,
+      "repoUrl": "https://github.com/gaurunnati01-dev/UI-clone-of-rejouice-",
+      "liveUrl": "https://rejouice-six.vercel.app",
+      "stack": ["React 19", "TypeScript", "Vite 6", "Tailwind CSS v4", "GSAP", "Lenis", "SplitType"],
+      "fde": {
+        "tagline": "Editorial interaction & motion clone of rejouice.com built across 12 reasoned commits with royalty-free media.",
+        "problem": "[A] \"chore: scaffold vite+react+ts because the existing repo has no build system\" — commit e1a0893, 2026-12-03; \"feat: add horizontal-scroll project section because the original site forces scroll direction change to reveal work\" — commit 4b83fdc, 2026-12-03.",
+        "constraints": "[A] \"fix: reduce hero video size to avoid 3MB+ payload on mobile\" — commit 7008c49, 2026-12-03. Copyrighted original site media replaced with Mixkit video (1.09 MB) and Unsplash/Picsum images; zero paid GSAP plugins (uses SplitType).",
+        "build": "[A] Built 10 signature interactions: full-bleed Mixkit video hero, rAF mix-blend custom cursor, Lenis smooth scroll, SplitType+GSAP ScrollTrigger text reveal, scroll-reversing marquee, clip-path curtains, pinned horizontal project track, full-screen menu overlay, GSAP snap counters, and editorial footer.",
+        "measure": "[A] Live Vercel URL (rejouice-six.vercel.app) returns HTTP 200 OK; tsc -b && vite build outputs 390.91 kB JS (131.00 kB gzipped); hero video downsized from 5.14 MB to 1.09 MB. Zero automated tests.",
+        "limitations": "[A] Documented in README.md: no WebGL shader passes, mobile horizontal-pin touch ergonomics are simplified, and project entries are statically typed without CMS backing (plus 0 test files).",
+        "deploymentStatus": "SHIPPED"
+      }
+    }
+  ],
+  "slots": [],
+  "excludeRepos": [
+    "gaurunnati01-dev",
+    "it-s-me",
+    "demo-portfolio",
+    "locomotive-scroll-website"
+  ]
+}
