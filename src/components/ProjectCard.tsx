@@ -53,7 +53,7 @@ export function ProjectCard({
         <div className="space-y-1.5">
           <div className="flex flex-wrap items-center gap-2">
             <span className="font-mono text-xs text-slate-500">
-              0{index + 1}
+              {String(index + 1).padStart(2, "0")}
             </span>
             <h3 className="text-lg sm:text-xl font-semibold text-white tracking-tight">
               {project.title}
@@ -101,7 +101,7 @@ export function ProjectCard({
       {project.image && (
         <div className="mt-4 overflow-hidden rounded-lg border border-[#1c2333] bg-[#0c0f16]">
           <div className="flex items-center justify-between border-b border-[#1c2333] px-3 py-1.5 font-mono text-[10px] uppercase tracking-wider text-slate-400">
-            <span>Live Deployment Screenshot</span>
+            <span>{project.liveUrl ? "Live Deployment Screenshot" : "Verified Homepage Screenshot"}</span>
             {project.liveUrl && (
               <a
                 href={project.liveUrl}

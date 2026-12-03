@@ -5,7 +5,7 @@ import { fileURLToPath } from "node:url";
 const GROQ_ENDPOINT = "https://api.groq.com/openai/v1/chat/completions";
 const GROQ_MODEL = "llama-3.3-70b-versatile";
 const MAX_README_CHARS = 2500;
-const MAX_PROJECTS = 5;
+const MAX_PROJECTS = 12;
 const REQUEST_TIMEOUT_MS = 15000;
 
 const REQUIRED_FDE_FIELDS = [
