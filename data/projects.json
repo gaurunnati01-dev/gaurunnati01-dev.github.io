@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T13:10:23.361Z",
+  "generatedAt": "2026-12-03T14:22:22.800Z",
   "owner": "gaurunnati01-dev",
   "metrics": {
     "reposScanned": 2,
@@ -7,7 +7,7 @@
     "groqCalls": 0,
     "fallbacks": 2,
     "githubApiAvailable": true,
-    "durationMs": 1585
+    "durationMs": 1823
   },
   "projects": [
     {
@@ -25,7 +25,7 @@
         "HTML5/CSS3",
         "Render"
       ],
-      "pushedAt": "2026-12-03T13:10:23.360Z",
+      "pushedAt": "2026-12-03T14:22:22.799Z",
       "latestSha": "curated-manifest",
       "summarySource": "verified-override",
       "fde": {
@@ -54,8 +54,8 @@
         "Tailwind CSS v4",
         "Lenis"
       ],
-      "pushedAt": "2026-10-30T13:10:03Z",
-      "latestSha": "70a6aaf16e3182de48c6369a13ca5b5cd2b2f743",
+      "pushedAt": "2026-12-03T13:53:30Z",
+      "latestSha": "ced161c1689f05e68b05ce6d32ad63000217a633",
       "summarySource": "verified-override",
       "fde": {
         "tagline": "3D Awwwards-Level Developer Portfolio built with React, GSAP, Three.js, and TailwindCSS.",
@@ -82,7 +82,7 @@
         "GitHub REST API",
         "Groq Llama 3.3 70B"
       ],
-      "pushedAt": "2026-12-03T13:10:23.360Z",
+      "pushedAt": "2026-12-03T14:22:22.799Z",
       "latestSha": "curated-manifest",
       "summarySource": "verified-override",
       "fde": {
@@ -111,8 +111,8 @@
         "Lenis",
         "SplitType"
       ],
-      "pushedAt": "2026-12-03T12:12:22Z",
-      "latestSha": "d1d11c9845a82cb4f4168b419ea3c9ab65c207d2",
+      "pushedAt": "2026-12-03T13:53:11Z",
+      "latestSha": "facf3f38da25204f7d321f6f9c9c861b76eacdbf",
       "summarySource": "verified-override",
       "fde": {
         "tagline": "Editorial interaction & motion clone of rejouice.com built across 12 reasoned commits with royalty-free media.",
