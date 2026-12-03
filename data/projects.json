@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T12:24:10.078Z",
+  "generatedAt": "2026-12-03T12:48:46.735Z",
   "owner": "gaurunnati01-dev",
   "metrics": {
     "reposScanned": 2,
@@ -7,7 +7,7 @@
     "groqCalls": 0,
     "fallbacks": 2,
     "githubApiAvailable": true,
-    "durationMs": 1663
+    "durationMs": 3355
   },
   "projects": [
     {
@@ -16,6 +16,7 @@
       "rank": 1,
       "repoUrl": "source private",
       "liveUrl": "https://aura-sync-music-player.onrender.com/",
+      "image": "/images/projects/aura-sync-music-player.png",
       "stack": [
         "JavaScript",
         "face-api.js",
@@ -24,7 +25,7 @@
         "HTML5/CSS3",
         "Render"
       ],
-      "pushedAt": "2026-12-03T12:24:10.078Z",
+      "pushedAt": "2026-12-03T12:48:46.734Z",
       "latestSha": "curated-manifest",
       "summarySource": "verified-override",
       "fde": {
@@ -43,6 +44,7 @@
       "rank": 2,
       "repoUrl": "https://github.com/gaurunnati01-dev/my-3d-portfolio",
       "liveUrl": "https://my-3d-portfolio-blond.vercel.app",
+      "image": "/images/projects/my-3d-portfolio.jpg",
       "stack": [
         "React 19",
         "Three.js",
@@ -71,6 +73,7 @@
       "rank": 3,
       "repoUrl": "https://github.com/gaurunnati01-dev/gaurunnati01-dev.github.io",
       "liveUrl": null,
+      "image": null,
       "stack": [
         "Next.js 15",
         "React 19",
@@ -79,7 +82,7 @@
         "GitHub REST API",
         "Groq Llama 3.3 70B"
       ],
-      "pushedAt": "2026-12-03T12:24:10.078Z",
+      "pushedAt": "2026-12-03T12:48:46.734Z",
       "latestSha": "curated-manifest",
       "summarySource": "verified-override",
       "fde": {
@@ -98,6 +101,7 @@
       "rank": 4,
       "repoUrl": "https://github.com/gaurunnati01-dev/UI-clone-of-rejouice-",
       "liveUrl": "https://rejouice-six.vercel.app",
+      "image": "/images/projects/rejouice-clone.png",
       "stack": [
         "React 19",
         "TypeScript",

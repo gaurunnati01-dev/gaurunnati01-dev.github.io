@@ -6,6 +6,7 @@
       "rank": 1,
       "repoUrl": "source private",
       "liveUrl": "https://aura-sync-music-player.onrender.com/",
+      "image": "/images/projects/aura-sync-music-player.png",
       "stack": ["JavaScript", "face-api.js", "MediaPipe Hands", "Socket.IO", "HTML5/CSS3", "Render"],
       "fde": {
         "tagline": "Aura — Mood-Based Music Player (live on Render; source private).",
@@ -23,6 +24,7 @@
       "rank": 2,
       "repoUrl": "https://github.com/gaurunnati01-dev/my-3d-portfolio",
       "liveUrl": "https://my-3d-portfolio-blond.vercel.app",
+      "image": "/images/projects/my-3d-portfolio.jpg",
       "stack": ["React 19", "Three.js", "@react-three/fiber", "@react-three/drei", "GSAP", "Tailwind CSS v4", "Lenis"],
       "fde": {
         "tagline": "3D Awwwards-Level Developer Portfolio built with React, GSAP, Three.js, and TailwindCSS.",
@@ -57,6 +59,7 @@
       "rank": 4,
       "repoUrl": "https://github.com/gaurunnati01-dev/UI-clone-of-rejouice-",
       "liveUrl": "https://rejouice-six.vercel.app",
+      "image": "/images/projects/rejouice-clone.png",
       "stack": ["React 19", "TypeScript", "Vite 6", "Tailwind CSS v4", "GSAP", "Lenis", "SplitType"],
       "fde": {
         "tagline": "Editorial interaction & motion clone of rejouice.com built across 12 reasoned commits with royalty-free media.",

@@ -97,6 +97,31 @@ export function ProjectCard({
         </div>
       </div>
 
+      {/* Optional Live Project Screenshot */}
+      {project.image && (
+        <div className="mt-4 overflow-hidden rounded-lg border border-[#1c2333] bg-[#0c0f16]">
+          <div className="flex items-center justify-between border-b border-[#1c2333] px-3 py-1.5 font-mono text-[10px] uppercase tracking-wider text-slate-400">
+            <span>Live Deployment Screenshot</span>
+            {project.liveUrl && (
+              <a
+                href={project.liveUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-sky-300 hover:text-sky-200 transition-colors"
+              >
+                {project.liveUrl} ↗
+              </a>
+            )}
+          </div>
+          <img
+            src={project.image}
+            alt={`${project.title} live deployment screenshot`}
+            loading="lazy"
+            className="w-full max-h-72 object-cover object-top"
+          />
+        </div>
+      )}
+
       {/* Non-negotiable 6-part FDE Evidence Grid */}
       <div className="mt-4 grid grid-cols-1 md:grid-cols-2 gap-3.5">
         {evidenceItems.map((item) => (

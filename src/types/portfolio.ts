@@ -14,6 +14,7 @@ export interface PortfolioProject {
   rank: number;
   repoUrl: string;
   liveUrl: string | null;
+  image?: string | null;
   stack: string[];
   pushedAt: string;
   latestSha: string;
