@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T12:12:40.836Z",
+  "generatedAt": "2026-12-03T12:24:10.078Z",
   "owner": "gaurunnati01-dev",
   "metrics": {
     "reposScanned": 2,
@@ -7,7 +7,7 @@
     "groqCalls": 0,
     "fallbacks": 2,
     "githubApiAvailable": true,
-    "durationMs": 3551
+    "durationMs": 1663
   },
   "projects": [
     {
@@ -24,7 +24,7 @@
         "HTML5/CSS3",
         "Render"
       ],
-      "pushedAt": "2026-12-03T12:12:40.836Z",
+      "pushedAt": "2026-12-03T12:24:10.078Z",
       "latestSha": "curated-manifest",
       "summarySource": "verified-override",
       "fde": {
@@ -79,7 +79,7 @@
         "GitHub REST API",
         "Groq Llama 3.3 70B"
       ],
-      "pushedAt": "2026-12-03T12:12:40.836Z",
+      "pushedAt": "2026-12-03T12:24:10.078Z",
       "latestSha": "curated-manifest",
       "summarySource": "verified-override",
       "fde": {
