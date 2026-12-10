@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T14:04:36.833Z",
+  "generatedAt": "2026-12-10T14:06:48.183Z",
   "owner": "gaurunnati01-dev",
   "metrics": {
     "reposScanned": 4,
@@ -7,9 +7,9 @@
     "cacheHits": 0,
     "groqCalls": 0,
     "fallbacks": 4,
-    "lastFallbackReason": "missing_api_key",
+    "lastFallbackReason": "http_404",
     "githubApiAvailable": true,
-    "durationMs": 6152
+    "durationMs": 2430
   },
   "projects": [
     {
@@ -30,7 +30,7 @@
         "MongoDB",
         "EJS"
       ],
-      "pushedAt": "2026-12-10T14:04:36.832Z",
+      "pushedAt": "2026-12-10T14:06:48.183Z",
       "latestSha": "curated-manifest",
       "summarySource": "curated-override",
       "fde": {
@@ -60,7 +60,7 @@
         "Express",
         "JWT RBAC"
       ],
-      "pushedAt": "2026-12-10T14:04:36.832Z",
+      "pushedAt": "2026-12-10T14:06:48.183Z",
       "latestSha": "curated-manifest",
       "summarySource": "curated-override",
       "fde": {
@@ -90,7 +90,7 @@
         "GitHub Actions",
         "Groq Llama 3.3"
       ],
-      "pushedAt": "2026-12-10T14:04:36.832Z",
+      "pushedAt": "2026-12-10T14:06:48.183Z",
       "latestSha": "curated-manifest",
       "summarySource": "curated-override",
       "fde": {
@@ -120,7 +120,7 @@
         "React Slick",
         "Axios"
       ],
-      "pushedAt": "2026-12-10T14:04:36.832Z",
+      "pushedAt": "2026-12-10T14:06:48.183Z",
       "latestSha": "curated-manifest",
       "summarySource": "curated-override",
       "fde": {
@@ -149,7 +149,7 @@
         "Scikit-Learn",
         "SHAP"
       ],
-      "pushedAt": "2026-12-10T14:04:36.832Z",
+      "pushedAt": "2026-12-10T14:06:48.183Z",
       "latestSha": "curated-manifest",
       "summarySource": "curated-override",
       "fde": {
@@ -240,7 +240,7 @@
         "cobe",
         "Tailwind CSS v4"
       ],
-      "pushedAt": "2026-12-10T14:04:36.833Z",
+      "pushedAt": "2026-12-10T14:06:48.183Z",
       "latestSha": "curated-manifest",
       "summarySource": "curated-override",
       "fde": {
@@ -323,7 +323,7 @@
         "Tailwind CSS",
         "HTML5"
       ],
-      "pushedAt": "2026-12-10T14:04:36.833Z",
+      "pushedAt": "2026-12-10T14:06:48.183Z",
       "latestSha": "curated-manifest",
       "summarySource": "curated-override",
       "fde": {
