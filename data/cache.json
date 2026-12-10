@@ -1,9 +1,9 @@
 {
   "gaurunnati01-dev/my-3d-portfolio": {
     "sha": "ced161c1689f05e68b05ce6d32ad63000217a633",
-    "updatedAt": "2026-12-10T14:58:06.072Z",
+    "updatedAt": "2026-12-10T14:59:41.023Z",
     "source": "fallback",
-    "fallbackReason": "missing_api_key",
+    "fallbackReason": "http_404:model_not_found",
     "model": null,
     "fde": {
       "tagline": "This is my portfolio",
@@ -17,9 +17,9 @@
   },
   "gaurunnati01-dev/UI-clone-of-rejouice-": {
     "sha": "facf3f38da25204f7d321f6f9c9c861b76eacdbf",
-    "updatedAt": "2026-12-10T14:58:06.824Z",
+    "updatedAt": "2026-12-10T14:59:41.680Z",
     "source": "fallback",
-    "fallbackReason": "missing_api_key",
+    "fallbackReason": "http_404:model_not_found",
     "model": null,
     "fde": {
       "tagline": "it is a animated and attractive one.",
@@ -33,9 +33,9 @@
   },
   "gaurunnati01-dev/locomotive-scroll-website": {
     "sha": "cca64c47a020c4ad90d37827062c5af62a5a279d",
-    "updatedAt": "2026-12-10T14:58:07.688Z",
+    "updatedAt": "2026-12-10T14:59:42.547Z",
     "source": "fallback",
-    "fallbackReason": "missing_api_key",
+    "fallbackReason": "http_404:model_not_found",
     "model": null,
     "fde": {
       "tagline": "showing Parallex Effect; Smooth Scrolling ;etc",
@@ -49,9 +49,9 @@
   },
   "gaurunnati01-dev/demo-portfolio": {
     "sha": "0625fa25739d2841b73b15c2f5525b6df4e8bd54",
-    "updatedAt": "2026-12-10T14:58:05.147Z",
+    "updatedAt": "2026-12-10T14:59:40.278Z",
     "source": "fallback",
-    "fallbackReason": "missing_api_key",
+    "fallbackReason": "http_404:model_not_found",
     "model": null,
     "fde": {
       "tagline": "A collection of mock and personal projects created  to showcase the abilities.",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T14:58:07.688Z",
+  "generatedAt": "2026-12-10T14:59:42.547Z",
   "owner": "gaurunnati01-dev",
   "metrics": {
     "reposScanned": 4,
@@ -7,9 +7,9 @@
     "cacheHits": 0,
     "groqCalls": 0,
     "fallbacks": 4,
-    "lastFallbackReason": "missing_api_key",
+    "lastFallbackReason": "http_404:model_not_found",
     "githubApiAvailable": true,
-    "durationMs": 3937
+    "durationMs": 3547
   },
   "projects": [
     {
@@ -31,7 +31,7 @@
         "MongoDB",
         "EJS"
       ],
-      "pushedAt": "2026-12-10T14:58:07.688Z",
+      "pushedAt": "2026-12-10T14:59:42.547Z",
       "latestSha": "curated-manifest",
       "summarySource": "curated-override",
       "fde": {
@@ -61,7 +61,7 @@
         "Express",
         "JWT RBAC"
       ],
-      "pushedAt": "2026-12-10T14:58:07.688Z",
+      "pushedAt": "2026-12-10T14:59:42.547Z",
       "latestSha": "curated-manifest",
       "summarySource": "curated-override",
       "fde": {
@@ -91,7 +91,7 @@
         "GitHub Actions",
         "Groq Llama 3.3"
       ],
-      "pushedAt": "2026-12-10T14:58:07.688Z",
+      "pushedAt": "2026-12-10T14:59:42.547Z",
       "latestSha": "curated-manifest",
       "summarySource": "curated-override",
       "fde": {
@@ -121,7 +121,7 @@
         "React Slick",
         "Axios"
       ],
-      "pushedAt": "2026-12-10T14:58:07.688Z",
+      "pushedAt": "2026-12-10T14:59:42.547Z",
       "latestSha": "curated-manifest",
       "summarySource": "curated-override",
       "fde": {
@@ -151,7 +151,7 @@
         "cobe",
         "Tailwind CSS v4"
       ],
-      "pushedAt": "2026-12-10T14:58:07.688Z",
+      "pushedAt": "2026-12-10T14:59:42.547Z",
       "latestSha": "curated-manifest",
       "summarySource": "curated-override",
       "fde": {
@@ -295,7 +295,7 @@
         "Tailwind CSS",
         "HTML5"
       ],
-      "pushedAt": "2026-12-10T14:58:07.688Z",
+      "pushedAt": "2026-12-10T14:59:42.547Z",
       "latestSha": "curated-manifest",
       "summarySource": "curated-override",
       "fde": {
