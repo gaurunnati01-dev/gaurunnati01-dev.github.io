@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-10T16:19:09.344Z",
+  "generatedAt": "2026-12-10T16:24:19.301Z",
   "owner": "gaurunnati01-dev",
   "metrics": {
-    "reposScanned": 0,
+    "reposScanned": 4,
     "curatedCount": 10,
     "cacheHits": 0,
     "groqCalls": 0,
-    "fallbacks": 0,
-    "lastFallbackReason": null,
-    "githubApiAvailable": false,
-    "durationMs": 182
+    "fallbacks": 4,
+    "lastFallbackReason": "http_404:model_not_found",
+    "githubApiAvailable": true,
+    "durationMs": 3929
   },
   "projects": [
     {
@@ -31,7 +31,7 @@
         "MongoDB",
         "EJS"
       ],
-      "pushedAt": "2026-12-10T16:19:09.343Z",
+      "pushedAt": "2026-12-10T16:24:19.301Z",
       "latestSha": "curated-manifest",
       "summarySource": "curated-override",
       "fde": {
@@ -61,7 +61,7 @@
         "Express",
         "JWT RBAC"
       ],
-      "pushedAt": "2026-12-10T16:19:09.344Z",
+      "pushedAt": "2026-12-10T16:24:19.301Z",
       "latestSha": "curated-manifest",
       "summarySource": "curated-override",
       "fde": {
@@ -91,7 +91,7 @@
         "GitHub Actions",
         "Groq Llama 3.3"
       ],
-      "pushedAt": "2026-12-10T16:19:09.344Z",
+      "pushedAt": "2026-12-10T16:24:19.301Z",
       "latestSha": "curated-manifest",
       "summarySource": "curated-override",
       "fde": {
@@ -121,7 +121,7 @@
         "React Router v6",
         "Context API"
       ],
-      "pushedAt": "2026-12-10T16:19:09.344Z",
+      "pushedAt": "2026-12-10T16:24:19.301Z",
       "latestSha": "curated-manifest",
       "summarySource": "curated-override",
       "fde": {
@@ -151,7 +151,7 @@
         "cobe",
         "Tailwind CSS v4"
       ],
-      "pushedAt": "2026-12-10T16:19:09.344Z",
+      "pushedAt": "2026-12-10T16:24:19.301Z",
       "latestSha": "curated-manifest",
       "summarySource": "curated-override",
       "fde": {
@@ -182,7 +182,7 @@
         "Lenis",
         "SplitType"
       ],
-      "pushedAt": "2026-12-10T14:59:41.680Z",
+      "pushedAt": "2026-12-03T13:53:11Z",
       "latestSha": "facf3f38da25204f7d321f6f9c9c861b76eacdbf",
       "summarySource": "curated-override",
       "fde": {
@@ -212,8 +212,8 @@
         "Lenis",
         "Tailwind CSS v4"
       ],
-      "pushedAt": "2026-12-10T14:59:41.023Z",
-      "latestSha": "ced161c1689f05e68b05ce6d32ad63000217a633",
+      "pushedAt": "2026-12-10T16:17:40Z",
+      "latestSha": "92809ba2d82caadd2f2375e4961f54e4036ac21e",
       "summarySource": "curated-override",
       "fde": {
         "tagline": "Multi-section 3D web showcase featuring an orbital sphere hero, GSAP ScrollTrigger pins, and Lenis scrolling.",
@@ -240,7 +240,7 @@
         "Tailwind CSS",
         "JavaScript"
       ],
-      "pushedAt": "2026-12-10T14:59:40.278Z",
+      "pushedAt": "2026-12-03T15:18:22Z",
       "latestSha": "0625fa25739d2841b73b15c2f5525b6df4e8bd54",
       "summarySource": "curated-override",
       "fde": {
@@ -268,7 +268,7 @@
         "JavaScript",
         "Locomotive Scroll"
       ],
-      "pushedAt": "2026-12-10T14:59:42.547Z",
+      "pushedAt": "2025-08-30T19:06:21Z",
       "latestSha": "cca64c47a020c4ad90d37827062c5af62a5a279d",
       "summarySource": "curated-override",
       "fde": {
@@ -295,7 +295,7 @@
         "Tailwind CSS",
         "HTML5"
       ],
-      "pushedAt": "2026-12-10T16:19:09.344Z",
+      "pushedAt": "2026-12-10T16:24:19.301Z",
       "latestSha": "curated-manifest",
       "summarySource": "curated-override",
       "fde": {
