@@ -389,6 +389,7 @@ export async function ingestRepositories({
         sha: latestSha,
         updatedAt: new Date().toISOString(),
         source,
+        fallbackReason: source === "groq" ? null : groqResult.reason,
         model: source === "groq" ? GROQ_MODEL : null,
         fde: fdeSummary,
       };

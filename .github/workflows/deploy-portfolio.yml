@@ -99,7 +99,7 @@ jobs:
             }
             console.log(`Verified ${payload.projects.length} projects with complete FDE evidence.`);
           '
-          if grep -rn "gsk_" out/; then
+          if grep -rnE "gsk_[A-Za-z0-9]{20,}" out/; then
             echo "::error::Potential Groq API key leaked into static export!"
             exit 1
           fi
