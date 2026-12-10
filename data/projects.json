@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-10T18:32:14.290Z",
+  "generatedAt": "2026-12-10T18:33:40.123Z",
   "owner": "gaurunnati01-dev",
   "metrics": {
-    "reposScanned": 0,
+    "reposScanned": 4,
     "curatedCount": 10,
     "cacheHits": 0,
     "groqCalls": 0,
-    "fallbacks": 0,
-    "lastFallbackReason": null,
-    "githubApiAvailable": false,
-    "durationMs": 85
+    "fallbacks": 4,
+    "lastFallbackReason": "http_404:model_not_found",
+    "githubApiAvailable": true,
+    "durationMs": 3537
   },
   "projects": [
     {
@@ -31,7 +31,7 @@
         "MongoDB",
         "EJS"
       ],
-      "pushedAt": "2026-12-10T18:32:14.288Z",
+      "pushedAt": "2026-12-10T18:33:40.123Z",
       "latestSha": "curated-manifest",
       "summarySource": "curated-override",
       "fde": {
@@ -61,7 +61,7 @@
         "Express",
         "JWT RBAC"
       ],
-      "pushedAt": "2026-12-10T18:32:14.289Z",
+      "pushedAt": "2026-12-10T18:33:40.123Z",
       "latestSha": "curated-manifest",
       "summarySource": "curated-override",
       "fde": {
@@ -91,7 +91,7 @@
         "GitHub Actions",
         "Groq Llama 3.3"
       ],
-      "pushedAt": "2026-12-10T18:32:14.289Z",
+      "pushedAt": "2026-12-10T18:33:40.123Z",
       "latestSha": "curated-manifest",
       "summarySource": "curated-override",
       "fde": {
@@ -121,7 +121,7 @@
         "React Router v6",
         "Context API"
       ],
-      "pushedAt": "2026-12-10T18:32:14.289Z",
+      "pushedAt": "2026-12-10T18:33:40.123Z",
       "latestSha": "curated-manifest",
       "summarySource": "curated-override",
       "fde": {
@@ -151,7 +151,7 @@
         "cobe",
         "Tailwind CSS v4"
       ],
-      "pushedAt": "2026-12-10T18:32:14.289Z",
+      "pushedAt": "2026-12-10T18:33:40.123Z",
       "latestSha": "curated-manifest",
       "summarySource": "curated-override",
       "fde": {
@@ -182,7 +182,7 @@
         "Lenis",
         "SplitType"
       ],
-      "pushedAt": "2026-12-10T17:09:02.237Z",
+      "pushedAt": "2026-12-03T13:53:11Z",
       "latestSha": "facf3f38da25204f7d321f6f9c9c861b76eacdbf",
       "summarySource": "curated-override",
       "fde": {
@@ -212,7 +212,7 @@
         "Lenis",
         "Tailwind CSS v4"
       ],
-      "pushedAt": "2026-12-10T17:09:00.821Z",
+      "pushedAt": "2026-12-10T17:06:25Z",
       "latestSha": "644261858b7ff3585253f9819f2e3707a60728b6",
       "summarySource": "curated-override",
       "fde": {
@@ -240,7 +240,7 @@
         "Tailwind CSS",
         "JavaScript"
       ],
-      "pushedAt": "2026-12-10T17:09:01.506Z",
+      "pushedAt": "2026-12-03T15:18:22Z",
       "latestSha": "0625fa25739d2841b73b15c2f5525b6df4e8bd54",
       "summarySource": "curated-override",
       "fde": {
@@ -268,7 +268,7 @@
         "JavaScript",
         "Locomotive Scroll"
       ],
-      "pushedAt": "2026-12-10T17:09:02.927Z",
+      "pushedAt": "2025-08-30T19:06:21Z",
       "latestSha": "cca64c47a020c4ad90d37827062c5af62a5a279d",
       "summarySource": "curated-override",
       "fde": {
@@ -295,7 +295,7 @@
         "Tailwind CSS",
         "HTML5"
       ],
-      "pushedAt": "2026-12-10T18:32:14.289Z",
+      "pushedAt": "2026-12-10T18:33:40.123Z",
       "latestSha": "curated-manifest",
       "summarySource": "curated-override",
       "fde": {
