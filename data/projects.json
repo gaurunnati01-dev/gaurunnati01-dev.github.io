@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-10T14:17:39.510Z",
+  "generatedAt": "2026-12-10T14:58:07.688Z",
   "owner": "gaurunnati01-dev",
   "metrics": {
     "reposScanned": 4,
-    "curatedCount": 11,
+    "curatedCount": 10,
     "cacheHits": 0,
     "groqCalls": 0,
     "fallbacks": 4,
-    "lastFallbackReason": "http_404:model_not_found",
+    "lastFallbackReason": "missing_api_key",
     "githubApiAvailable": true,
-    "durationMs": 2682
+    "durationMs": 3937
   },
   "projects": [
     {
@@ -26,19 +26,20 @@
         "Express 5",
         "Socket.IO",
         "face-api.js",
+        "MediaPipe Hands",
         "Gemini AI",
         "MongoDB",
         "EJS"
       ],
-      "pushedAt": "2026-12-10T14:17:39.510Z",
+      "pushedAt": "2026-12-10T14:58:07.688Z",
       "latestSha": "curated-manifest",
       "summarySource": "curated-override",
       "fde": {
-        "tagline": "Full-stack MVC AI music player using browser webcam expression detection and Socket.IO AI DJ radio.",
-        "problem": "Curates mood-aligned playlists from live webcam facial expressions without streaming video off-device.",
-        "constraints": "Hosted on Render free tier (cold starts after ~15m idle); runs pre-bundled face-api.js weights from /public/models and degrades to in-memory storage if MONGODB_URI is absent.",
-        "build": "Implemented MVC Express 5 + EJS backend (server.js, src/app.js), JWT cookie + bcryptjs authentication with Guest Demo access, browser expression/gesture tracking (detector.js, gesture.detector.js), Web Audio visualizer, and Socket.IO @google/genai DJ chat.",
-        "measure": "Live Render app serves 6 core endpoints (verified via test-endpoints.js smoke script for /, /api/music/preview, /search, /explore, and /mood/sad) with zero raw video frames sent over the network.",
+        "tagline": "Full-stack MVC AI music player using browser webcam expression & Namaste gesture detection with Socket.IO AI DJ radio.",
+        "problem": "Curates mood-aligned music from facial expressions and hand gestures without streaming raw camera frames off-device.",
+        "constraints": "Hosted on Render free tier (cold starts after ~15m idle); runs face-api.js weights locally from /public/models and degrades to in-memory storage if MONGODB_URI is absent.",
+        "build": "Implemented MVC Express 5 + EJS backend (server.js, src/app.js), JWT cookie + bcryptjs authentication with Guest Demo access, expression debouncing (detector.js, gesture.detector.js), Web Audio visualizer, and Socket.IO @google/genai DJ chat.",
+        "measure": "Live Render app verifies 6 core routes via test-endpoints.js (/, /api/music/preview, /search, /explore, /mood/sad) with zero raw video frames leaving client devices.",
         "limitations": "Render free-tier instances sleep after inactivity (~40s cold start); real-time mood scanning requires explicit browser camera permissions.",
         "deploymentStatus": "LIVE"
       }
@@ -60,7 +61,7 @@
         "Express",
         "JWT RBAC"
       ],
-      "pushedAt": "2026-12-10T14:17:39.510Z",
+      "pushedAt": "2026-12-10T14:58:07.688Z",
       "latestSha": "curated-manifest",
       "summarySource": "curated-override",
       "fde": {
@@ -90,16 +91,16 @@
         "GitHub Actions",
         "Groq Llama 3.3"
       ],
-      "pushedAt": "2026-12-10T14:17:39.510Z",
+      "pushedAt": "2026-12-10T14:58:07.688Z",
       "latestSha": "curated-manifest",
       "summarySource": "curated-override",
       "fde": {
         "tagline": "CI-automated Next.js static export ingesting public GitHub repos with SHA caching and deterministic fallbacks.",
         "problem": "Prevents static developer portfolios from drifting stale by automating GitHub repo ingestion cleanly in CI without client-side secrets.",
-        "constraints": "Free-tier GitHub Pages (output: 'export'), authenticated GitHub Actions REST quota, Groq Llama 3.3 summarization capped at 2,500 README chars, and strict zero-secret bundle smoke checks.",
-        "build": "Engineered scripts/ingest-repos.mjs (SHA-keyed data/cache.json, schema validation, 3-tier deterministic fallback), deploy-portfolio.yml GitHub Actions workflow, pre-deploy secret leak scan, and responsive UI.",
+        "constraints": "Free-tier GitHub Pages (output: 'export'), authenticated GitHub Actions REST quota, Groq API integration capped at 2,500 README chars, and strict zero-secret bundle smoke checks.",
+        "build": "Engineered scripts/ingest-repos.mjs (SHA-keyed data/cache.json, schema validation, model fallback cascade, 3-tier deterministic fallback), deploy-portfolio.yml GitHub Actions workflow, pre-deploy secret leak scan, and responsive UI.",
         "measure": "5/5 ingestion unit & 429 fallback resilience tests pass (node --test); 0 TypeScript errors (tsc --noEmit); Next.js static bundle outputs 103 kB First Load JS.",
-        "limitations": "Public REST discovery cannot inspect private repos without explicit overrides.json entries; un-keyed local runs intentionally use metadata fallbacks.",
+        "limitations": "Public REST discovery cannot inspect private repos without explicit overrides.json entries; relies on Groq workspace model allowlist access.",
         "deploymentStatus": "LIVE"
       }
     },
@@ -120,7 +121,7 @@
         "React Slick",
         "Axios"
       ],
-      "pushedAt": "2026-12-10T14:17:39.510Z",
+      "pushedAt": "2026-12-10T14:58:07.688Z",
       "latestSha": "curated-manifest",
       "summarySource": "curated-override",
       "fde": {
@@ -134,32 +135,33 @@
       }
     },
     {
-      "repo": "gaurunnati01-dev/upi-sentinel-core",
-      "title": "UPI Sentinel Core — Fraud Detection Prototype",
-      "category": "featured",
+      "repo": "gaurunnati01-dev/it-s-me",
+      "title": "3D Astronaut Parallax Portfolio (it-s-me)",
+      "category": "study",
       "rank": 5,
-      "repoUrl": null,
-      "liveUrl": null,
-      "image": "/images/projects/upi-fraud-detection.png",
+      "repoUrl": "https://github.com/gaurunnati01-dev/it-s-me",
+      "liveUrl": "https://it-s-me-eight.vercel.app/",
+      "image": "/images/projects/it-s-me.png",
       "coldStartNote": null,
       "stack": [
-        "Python",
-        "Flask 3.0",
-        "TensorFlow 2.13",
-        "Scikit-Learn",
-        "SHAP"
+        "React 19",
+        "Three.js / R3F",
+        "Motion",
+        "GSAP",
+        "cobe",
+        "Tailwind CSS v4"
       ],
-      "pushedAt": "2026-12-10T14:17:39.510Z",
+      "pushedAt": "2026-12-10T14:58:07.688Z",
       "latestSha": "curated-manifest",
       "summarySource": "curated-override",
       "fde": {
-        "tagline": "Anomaly-scoring prototype exploring multi-model UPI fraud classification and SHAP explanations.",
-        "problem": "Explores low-latency scoring signals (geo-velocity, VPA checks, IFSC validation) paired with human-readable SHAP risk explanations.",
-        "constraints": "Built for zero-cost Flask hosting with CPU-only inference; fraud classification operates on imbalanced transaction datasets.",
-        "build": "Combined scikit-learn and MLP classifiers alongside Haversine geo-velocity heuristics, IFSC verification, and SHAP attribution views.",
-        "measure": "Precision, recall, PR-AUC, and confusion matrix breakdown pending public dataset/source publication; prior Render endpoint currently inactive.",
-        "limitations": "Source code is not publicly linked and previous Render demo URL timed out after 60s; awaiting repo cleanup, imbalanced-class evaluation tables, and redeployment.",
-        "deploymentStatus": "PRIVATE / ARCHIVE"
+        "tagline": "Interactive WebGL astronaut mountain hero with searchable project explorer and detail modals.",
+        "problem": "Combines a cursor-reactive Three.js scene with searchable grid/list views of full-stack and UI works.",
+        "constraints": "Client-side Vite + React 19 SPA deployed on Vercel with static verified project screenshots in public/assets/projects/.",
+        "build": "Built R3F Canvas astronaut hero, interactive cobe Globe bento, searchable project cards, modal details, and FDE Loop marquee.",
+        "measure": "Vite production build compiles cleanly (12.19 kB gzipped CSS, 436.22 kB gzipped JS) and serves live at it-s-me-eight.vercel.app (0.96s).",
+        "limitations": "Large unsplit Three.js client bundle (~1.49 MB raw JS) and pre-existing ESLint prop-types warnings.",
+        "deploymentStatus": "LIVE"
       }
     },
     {
@@ -224,40 +226,10 @@
       }
     },
     {
-      "repo": "gaurunnati01-dev/it-s-me",
-      "title": "3D Astronaut Parallax Showcase (it-s-me)",
-      "category": "study",
-      "rank": 8,
-      "repoUrl": "https://github.com/gaurunnati01-dev/it-s-me",
-      "liveUrl": null,
-      "image": "/images/projects/it-s-me.png",
-      "coldStartNote": null,
-      "stack": [
-        "React 19",
-        "Three.js / R3F",
-        "Motion",
-        "GSAP",
-        "cobe",
-        "Tailwind CSS v4"
-      ],
-      "pushedAt": "2026-12-10T14:17:39.510Z",
-      "latestSha": "curated-manifest",
-      "summarySource": "curated-override",
-      "fde": {
-        "tagline": "Interactive WebGL astronaut mountain hero with searchable project explorer and detail modals.",
-        "problem": "Combines a cursor-reactive Three.js scene with searchable grid/list views of creative and full-stack works.",
-        "constraints": "Client-side Vite + React 19 SPA with static verified project screenshots in public/assets/projects/.",
-        "build": "Built R3F Canvas astronaut hero, interactive cobe Globe bento, searchable project cards, modal details, and FDE Loop marquee.",
-        "measure": "Vite production build compiles cleanly (12.19 kB gzipped CSS, 437.32 kB gzipped JS).",
-        "limitations": "Not separately hosted on a production domain (superseded by gaurunnati01-dev.github.io); contains pre-existing ESLint prop-types warnings.",
-        "deploymentStatus": "CODE ONLY"
-      }
-    },
-    {
       "repo": "gaurunnati01-dev/demo-portfolio",
       "title": "Editorial Swiss-Grid Layout Study (demo-portfolio)",
       "category": "study",
-      "rank": 9,
+      "rank": 8,
       "repoUrl": "https://github.com/gaurunnati01-dev/demo-portfolio",
       "liveUrl": null,
       "image": "/images/projects/demo-portfolio.png",
@@ -285,7 +257,7 @@
       "repo": "gaurunnati01-dev/locomotive-scroll-website",
       "title": "Locomotive Scroll & Parallax Study",
       "category": "study",
-      "rank": 10,
+      "rank": 9,
       "repoUrl": "https://github.com/gaurunnati01-dev/locomotive-scroll-website",
       "liveUrl": null,
       "image": "/images/projects/locomotive-effect.png",
@@ -313,7 +285,7 @@
       "repo": "gaurunnati01-dev/k72-agency-clone",
       "title": "K72 Agency Grid UI Study",
       "category": "study",
-      "rank": 11,
+      "rank": 10,
       "repoUrl": null,
       "liveUrl": null,
       "image": "/images/projects/k72-clone.png",
@@ -323,7 +295,7 @@
         "Tailwind CSS",
         "HTML5"
       ],
-      "pushedAt": "2026-12-10T14:17:39.510Z",
+      "pushedAt": "2026-12-10T14:58:07.688Z",
       "latestSha": "curated-manifest",
       "summarySource": "curated-override",
       "fde": {

@@ -39,24 +39,25 @@ const FDE_LOOP = [
 
 const EXPERIENCE = [
   {
-    period: "2025 – 2026",
-    role: "Full-Stack Developer Intern",
-    org: "MOUTUPS",
+    period: "Aug. 2025 – Oct. 2026",
+    role: "Full-Stack Intern",
+    org: "Moutups · Bangalore, India (Remote)",
     status: "COMPLETED",
     bullets: [
-      "Engineered responsive React.js interfaces and RESTful Node.js/Express endpoints across agile product sprints.",
-      "Implemented JWT authentication flows, role-based access control (RBAC), and structured cloud database schemas.",
-      "Participated in code reviews, reusable UI component standardization, and CI/CD deployment checks.",
+      "Built and maintained 5+ responsive UI components and features for B2B and B2C portals using React and React Native.",
+      "Developed frontend screens and backend integrations for a live Progressive Web App (PWA) and a job recruiter application.",
+      "Built 7+ backend services and API integrations with Node.js, Express, and Python, connecting frontend flows to SQL data.",
+      "Fixed 50+ bugs and improved performance of JavaScript and AWS-based features by 95%; worked across product, QA, and design releases.",
     ],
   },
   {
-    period: "2022 – 2026",
+    period: "Aug. 2022 – May 2026",
     role: "B.Tech in Computer Science & Engineering",
-    org: "Undergraduate Engineering Foundation",
-    status: "COMPLETED",
+    org: "Kothiwal Institute of Technology and Professional Studies (KITPS), Moradabad · AKTU",
+    status: "CGPA 7.45/10",
     bullets: [
-      "Built full-stack web platforms across React, Next.js, TypeScript, Node.js, Express, MongoDB, and SQLite/Postgres.",
-      "Applied computer vision (face-api.js), LLM CI pipelines, and OWASP API authorization patterns under zero-cost constraints.",
+      "CGPA: 7.45 / 10 (74.5%, First Division) — Coursework: DSA, Databases (DBMS), OS, Computer Networks, Software Engineering, and ML.",
+      "Built full-stack platforms across React, Next.js, TypeScript, Node.js/Express, Python, MongoDB, SQL, browser CV (face-api.js, MediaPipe), and GitHub Actions.",
     ],
   },
 ];
@@ -302,10 +303,17 @@ export default function HomePage() {
             <div className="space-y-1">
               <h2 className="text-xl font-bold text-white">Get in Touch</h2>
               <p className="text-sm text-slate-300">
-                Open to Fullstack, AI &amp; Forward Deployed Engineer roles · Based in India (IST) · Open to remote &amp; relocation.
+                Open to Fullstack, AI &amp; Forward Deployed Engineer roles · Available immediately (full-time, no notice period) · Aligarh, UP · Open to remote &amp; relocation (Bangalore / pan-India).
               </p>
             </div>
             <div className="flex flex-wrap gap-2.5 text-xs sm:text-sm shrink-0">
+              <a
+                href="/Unnati_Gaur_Resume.pdf"
+                download="Unnati_Gaur_Resume.pdf"
+                className="rounded-md border border-amber-500/40 bg-amber-500/10 px-3.5 py-2 font-medium text-amber-200 hover:bg-amber-500/20 transition-colors"
+              >
+                Download Resume (PDF) ↓
+              </a>
               <a
                 href="mailto:gaurunnati01@gmail.com"
                 className="rounded-md border border-emerald-500/40 bg-emerald-500/10 px-3.5 py-2 font-medium text-emerald-200 hover:bg-emerald-500/20 transition-colors"
