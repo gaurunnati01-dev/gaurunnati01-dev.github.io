@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T14:06:48.183Z",
+  "generatedAt": "2026-12-10T14:13:04.482Z",
   "owner": "gaurunnati01-dev",
   "metrics": {
     "reposScanned": 4,
@@ -9,7 +9,7 @@
     "fallbacks": 4,
     "lastFallbackReason": "http_404",
     "githubApiAvailable": true,
-    "durationMs": 2430
+    "durationMs": 3531
   },
   "projects": [
     {
@@ -30,7 +30,7 @@
         "MongoDB",
         "EJS"
       ],
-      "pushedAt": "2026-12-10T14:06:48.183Z",
+      "pushedAt": "2026-12-10T14:13:04.482Z",
       "latestSha": "curated-manifest",
       "summarySource": "curated-override",
       "fde": {
@@ -60,7 +60,7 @@
         "Express",
         "JWT RBAC"
       ],
-      "pushedAt": "2026-12-10T14:06:48.183Z",
+      "pushedAt": "2026-12-10T14:13:04.482Z",
       "latestSha": "curated-manifest",
       "summarySource": "curated-override",
       "fde": {
@@ -90,14 +90,14 @@
         "GitHub Actions",
         "Groq Llama 3.3"
       ],
-      "pushedAt": "2026-12-10T14:06:48.183Z",
+      "pushedAt": "2026-12-10T14:13:04.482Z",
       "latestSha": "curated-manifest",
       "summarySource": "curated-override",
       "fde": {
         "tagline": "CI-automated Next.js static export ingesting public GitHub repos with SHA caching and deterministic fallbacks.",
         "problem": "Prevents static developer portfolios from drifting stale by automating GitHub repo ingestion cleanly in CI without client-side secrets.",
         "constraints": "Free-tier GitHub Pages (output: 'export'), authenticated GitHub Actions REST quota, Groq Llama 3.3 summarization capped at 2,500 README chars, and strict zero-secret bundle smoke checks.",
-        "build": "Engineered scripts/ingest-repos.mjs (SHA-keyed data/cache.json, schema validation, 3-tier deterministic fallback), deploy-portfolio.yml GitHub Actions workflow, pre-deploy gsk_ leak scan, and responsive UI.",
+        "build": "Engineered scripts/ingest-repos.mjs (SHA-keyed data/cache.json, schema validation, 3-tier deterministic fallback), deploy-portfolio.yml GitHub Actions workflow, pre-deploy secret leak scan, and responsive UI.",
         "measure": "5/5 ingestion unit & 429 fallback resilience tests pass (node --test); 0 TypeScript errors (tsc --noEmit); Next.js static bundle outputs 103 kB First Load JS.",
         "limitations": "Public REST discovery cannot inspect private repos without explicit overrides.json entries; un-keyed local runs intentionally use metadata fallbacks.",
         "deploymentStatus": "LIVE"
@@ -120,7 +120,7 @@
         "React Slick",
         "Axios"
       ],
-      "pushedAt": "2026-12-10T14:06:48.183Z",
+      "pushedAt": "2026-12-10T14:13:04.482Z",
       "latestSha": "curated-manifest",
       "summarySource": "curated-override",
       "fde": {
@@ -149,7 +149,7 @@
         "Scikit-Learn",
         "SHAP"
       ],
-      "pushedAt": "2026-12-10T14:06:48.183Z",
+      "pushedAt": "2026-12-10T14:13:04.482Z",
       "latestSha": "curated-manifest",
       "summarySource": "curated-override",
       "fde": {
@@ -240,7 +240,7 @@
         "cobe",
         "Tailwind CSS v4"
       ],
-      "pushedAt": "2026-12-10T14:06:48.183Z",
+      "pushedAt": "2026-12-10T14:13:04.482Z",
       "latestSha": "curated-manifest",
       "summarySource": "curated-override",
       "fde": {
@@ -323,7 +323,7 @@
         "Tailwind CSS",
         "HTML5"
       ],
-      "pushedAt": "2026-12-10T14:06:48.183Z",
+      "pushedAt": "2026-12-10T14:13:04.482Z",
       "latestSha": "curated-manifest",
       "summarySource": "curated-override",
       "fde": {
