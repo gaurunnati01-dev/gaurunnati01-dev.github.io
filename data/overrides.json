@@ -26,17 +26,18 @@
       "category": "featured",
       "rank": 2,
       "repoUrl": "https://github.com/gaurunnati01-dev/management-system-in-small-group",
-      "liveUrl": null,
+      "liveUrl": "https://pravaha-management-system.onrender.com/",
+      "coldStartNote": "First load ~40s (Render free tier)",
       "image": "/images/projects/task-management.png",
       "stack": ["React 19", "Vite", "Tailwind CSS", "Node.js", "Express", "JWT RBAC"],
       "fde": {
-        "tagline": "Role-based team operations portal unifying task delegation, leave accounting, blockers, and shared docs.",
+        "tagline": "Role-based team operations portal unifying task delegation, leave accounting, blockers, KPI metrics, CSV exports, and shared docs.",
         "problem": "Replaces fragmented team spreadsheets with a unified state-machine workflow and strict object-level RBAC enforcement.",
-        "constraints": "Single-service Node/Express design with JWT + hashed refresh token rotation, SQLite fallback when Postgres DATABASE_URL is absent, and 4-layer BOLA/IDOR authorization checks.",
-        "build": "Built finite-state Task delegation (DRAFT -> ASSIGNED -> IN_PROGRESS -> SUBMITTED -> COMPLETED), Leaves & Permits, Issues & Blockers, Shared Documents hub, unified Express static serving, and render.yaml Blueprint.",
-        "measure": "19/19 backend Jest integration tests pass in 4.66s (tests/api.test.js covering RBAC, BOLA prevention, atomic leave balances, and state transitions); frontend builds cleanly (87.90 kB gzipped JS).",
-        "limitations": "Render web service creation is pending interactive Blueprint confirmation via render.yaml; Postgres Row-Level Security is deferred while running on SQLite fallback.",
-        "deploymentStatus": "CODE ONLY"
+        "constraints": "Hosted live on Render free tier (~40s cold start) with JWT + hashed refresh token rotation, SQLite/Postgres Sequelize backend, reverse-proxy rate limiting, and 4-layer BOLA/IDOR authorization checks.",
+        "build": "Built finite-state Task delegation (DRAFT -> ASSIGNED -> IN_PROGRESS -> SUBMITTED -> COMPLETED), Leaves & Permits, Issues & Blockers, Shared Documents hub, mounted CSV exports (/api/export), 1-click demo role sign-in, and idempotent workspace seeding (seedDemo.js).",
+        "measure": "19/19 backend Jest integration tests pass in 8.72s (tests/api.test.js covering RBAC, BOLA prevention, atomic leave balances, and state transitions); frontend builds cleanly (88.57 kB gzipped JS) and serves live on Render.",
+        "limitations": "Render free-tier instances sleep after inactivity (~40s cold start); SQLite ephemeral storage resets across dyno restarts unless paired with Postgres DATABASE_URL.",
+        "deploymentStatus": "LIVE"
       }
     },
     {

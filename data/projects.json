@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-10T18:33:40.123Z",
+  "generatedAt": "2026-12-10T18:37:12.355Z",
   "owner": "gaurunnati01-dev",
   "metrics": {
-    "reposScanned": 4,
+    "reposScanned": 0,
     "curatedCount": 10,
     "cacheHits": 0,
     "groqCalls": 0,
-    "fallbacks": 4,
-    "lastFallbackReason": "http_404:model_not_found",
-    "githubApiAvailable": true,
-    "durationMs": 3537
+    "fallbacks": 0,
+    "lastFallbackReason": null,
+    "githubApiAvailable": false,
+    "durationMs": 172
   },
   "projects": [
     {
@@ -31,7 +31,7 @@
         "MongoDB",
         "EJS"
       ],
-      "pushedAt": "2026-12-10T18:33:40.123Z",
+      "pushedAt": "2026-12-10T18:37:12.353Z",
       "latestSha": "curated-manifest",
       "summarySource": "curated-override",
       "fde": {
@@ -50,9 +50,9 @@
       "category": "featured",
       "rank": 2,
       "repoUrl": "https://github.com/gaurunnati01-dev/management-system-in-small-group",
-      "liveUrl": null,
+      "liveUrl": "https://pravaha-management-system.onrender.com/",
       "image": "/images/projects/task-management.png",
-      "coldStartNote": null,
+      "coldStartNote": "First load ~40s (Render free tier)",
       "stack": [
         "React 19",
         "Vite",
@@ -61,17 +61,17 @@
         "Express",
         "JWT RBAC"
       ],
-      "pushedAt": "2026-12-10T18:33:40.123Z",
+      "pushedAt": "2026-12-10T18:37:12.355Z",
       "latestSha": "curated-manifest",
       "summarySource": "curated-override",
       "fde": {
-        "tagline": "Role-based team operations portal unifying task delegation, leave accounting, blockers, and shared docs.",
+        "tagline": "Role-based team operations portal unifying task delegation, leave accounting, blockers, KPI metrics, CSV exports, and shared docs.",
         "problem": "Replaces fragmented team spreadsheets with a unified state-machine workflow and strict object-level RBAC enforcement.",
-        "constraints": "Single-service Node/Express design with JWT + hashed refresh token rotation, SQLite fallback when Postgres DATABASE_URL is absent, and 4-layer BOLA/IDOR authorization checks.",
-        "build": "Built finite-state Task delegation (DRAFT -> ASSIGNED -> IN_PROGRESS -> SUBMITTED -> COMPLETED), Leaves & Permits, Issues & Blockers, Shared Documents hub, unified Express static serving, and render.yaml Blueprint.",
-        "measure": "19/19 backend Jest integration tests pass in 4.66s (tests/api.test.js covering RBAC, BOLA prevention, atomic leave balances, and state transitions); frontend builds cleanly (87.90 kB gzipped JS).",
-        "limitations": "Render web service creation is pending interactive Blueprint confirmation via render.yaml; Postgres Row-Level Security is deferred while running on SQLite fallback.",
-        "deploymentStatus": "CODE ONLY"
+        "constraints": "Hosted live on Render free tier (~40s cold start) with JWT + hashed refresh token rotation, SQLite/Postgres Sequelize backend, reverse-proxy rate limiting, and 4-layer BOLA/IDOR authorization checks.",
+        "build": "Built finite-state Task delegation (DRAFT -> ASSIGNED -> IN_PROGRESS -> SUBMITTED -> COMPLETED), Leaves & Permits, Issues & Blockers, Shared Documents hub, mounted CSV exports (/api/export), 1-click demo role sign-in, and idempotent workspace seeding (seedDemo.js).",
+        "measure": "19/19 backend Jest integration tests pass in 8.72s (tests/api.test.js covering RBAC, BOLA prevention, atomic leave balances, and state transitions); frontend builds cleanly (88.57 kB gzipped JS) and serves live on Render.",
+        "limitations": "Render free-tier instances sleep after inactivity (~40s cold start); SQLite ephemeral storage resets across dyno restarts unless paired with Postgres DATABASE_URL.",
+        "deploymentStatus": "LIVE"
       }
     },
     {
@@ -91,7 +91,7 @@
         "GitHub Actions",
         "Groq Llama 3.3"
       ],
-      "pushedAt": "2026-12-10T18:33:40.123Z",
+      "pushedAt": "2026-12-10T18:37:12.355Z",
       "latestSha": "curated-manifest",
       "summarySource": "curated-override",
       "fde": {
@@ -121,7 +121,7 @@
         "React Router v6",
         "Context API"
       ],
-      "pushedAt": "2026-12-10T18:33:40.123Z",
+      "pushedAt": "2026-12-10T18:37:12.355Z",
       "latestSha": "curated-manifest",
       "summarySource": "curated-override",
       "fde": {
@@ -151,7 +151,7 @@
         "cobe",
         "Tailwind CSS v4"
       ],
-      "pushedAt": "2026-12-10T18:33:40.123Z",
+      "pushedAt": "2026-12-10T18:37:12.355Z",
       "latestSha": "curated-manifest",
       "summarySource": "curated-override",
       "fde": {
@@ -182,7 +182,7 @@
         "Lenis",
         "SplitType"
       ],
-      "pushedAt": "2026-12-03T13:53:11Z",
+      "pushedAt": "2026-12-10T18:33:39.470Z",
       "latestSha": "facf3f38da25204f7d321f6f9c9c861b76eacdbf",
       "summarySource": "curated-override",
       "fde": {
@@ -212,7 +212,7 @@
         "Lenis",
         "Tailwind CSS v4"
       ],
-      "pushedAt": "2026-12-10T17:06:25Z",
+      "pushedAt": "2026-12-10T18:33:37.893Z",
       "latestSha": "644261858b7ff3585253f9819f2e3707a60728b6",
       "summarySource": "curated-override",
       "fde": {
@@ -240,7 +240,7 @@
         "Tailwind CSS",
         "JavaScript"
       ],
-      "pushedAt": "2026-12-03T15:18:22Z",
+      "pushedAt": "2026-12-10T18:33:38.742Z",
       "latestSha": "0625fa25739d2841b73b15c2f5525b6df4e8bd54",
       "summarySource": "curated-override",
       "fde": {
@@ -268,7 +268,7 @@
         "JavaScript",
         "Locomotive Scroll"
       ],
-      "pushedAt": "2025-08-30T19:06:21Z",
+      "pushedAt": "2026-12-10T18:33:40.123Z",
       "latestSha": "cca64c47a020c4ad90d37827062c5af62a5a279d",
       "summarySource": "curated-override",
       "fde": {
@@ -295,7 +295,7 @@
         "Tailwind CSS",
         "HTML5"
       ],
-      "pushedAt": "2026-12-10T18:33:40.123Z",
+      "pushedAt": "2026-12-10T18:37:12.355Z",
       "latestSha": "curated-manifest",
       "summarySource": "curated-override",
       "fde": {
