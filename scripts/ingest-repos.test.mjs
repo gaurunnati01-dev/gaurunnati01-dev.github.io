@@ -46,7 +46,7 @@ describe("buildFallbackFde", () => {
     );
     assert.equal(validateFdePayload(fde), true);
     assert.equal(fde.problem, "GitHub API short description.");
-    assert.equal(fde.deploymentStatus, "ACTIVE");
+    assert.equal(fde.deploymentStatus, "CODE ONLY");
   });
 
   it("falls back to README first sentence when GitHub description is blank", () => {
@@ -56,7 +56,7 @@ describe("buildFallbackFde", () => {
     );
     assert.equal(validateFdePayload(fde), true);
     assert.equal(fde.problem, "Detects fraud anomalies using gradient boosted trees.");
-    assert.equal(fde.deploymentStatus, "SHIPPED");
+    assert.equal(fde.deploymentStatus, "LIVE");
   });
 });
 

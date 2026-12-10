@@ -91,10 +91,10 @@ export function buildFallbackFde(repo, readmeText = "") {
     constraints: `Public GitHub repository (${stackLabel}); built under zero-cost open-source/free-tier constraints.`,
     build: `Implemented in ${stackLabel}${repo.topics?.length ? ` (${repo.topics.join(", ")})` : ""} and published to GitHub.`,
     measure:
-      "Automated runtime metrics not yet instrumented; verified via repository build and source inspection.",
+      "Runtime benchmarks not yet instrumented in repository README.",
     limitations:
-      "Auto-ingested fallback summary (AI summarization unavailable or skipped); see repository README for deep technical nuances.",
-    deploymentStatus: hasHomepage ? "SHIPPED" : "ACTIVE",
+      "Metadata fallback summary used (AI summarization skipped or unavailable); see repository README for details.",
+    deploymentStatus: hasHomepage ? "LIVE" : "CODE ONLY",
   };
 }
 
@@ -124,7 +124,7 @@ export async function summarizeWithGroq({ repo, readmeText, apiKey, fetchImpl = 
   const systemPrompt = [
     "You are a ruthlessly factual Forward Deployed Engineer summarizing a GitHub repository for a technical hiring manager.",
     "Return strictly valid JSON with keys: tagline, problem, constraints, build, measure, limitations, deploymentStatus.",
-    "deploymentStatus must be one of: SHIPPED, ACTIVE, BUILDING.",
+    "deploymentStatus must be one of: LIVE, CODE ONLY, PRIVATE / ARCHIVE.",
     "CRITICAL ANTI-HALLUCINATION RULE: Never invent metrics, percentages, user counts, or latency numbers not explicitly written in the README.",
     "If no measurements appear in the README, write: 'Not yet instrumented in repository README.' for the measure field.",
     "limitations must honestly name concrete engineering trade-offs, missing tests, or scaling limits.",
@@ -183,13 +183,13 @@ export async function summarizeWithGroq({ repo, readmeText, apiKey, fetchImpl = 
         return { ok: false, reason: "invalid_schema" };
       }
 
-      const normalizedStatus = ["SHIPPED", "ACTIVE", "BUILDING"].includes(
+      const normalizedStatus = ["LIVE", "CODE ONLY", "PRIVATE / ARCHIVE"].includes(
         String(parsed.deploymentStatus).toUpperCase()
       )
         ? String(parsed.deploymentStatus).toUpperCase()
         : repo.homepage
-          ? "SHIPPED"
-          : "ACTIVE";
+          ? "LIVE"
+          : "CODE ONLY";
 
       return {
         ok: true,
@@ -293,9 +293,11 @@ export async function ingestRepositories({
 
   const metrics = {
     reposScanned: 0,
+    curatedCount: pinnedList.length,
     cacheHits: 0,
     groqCalls: 0,
     fallbacks: 0,
+    lastFallbackReason: null,
     githubApiAvailable: true,
   };
 
@@ -371,6 +373,7 @@ export async function ingestRepositories({
         source = "groq";
       } else {
         metrics.fallbacks += 1;
+        metrics.lastFallbackReason = groqResult.reason || "fallback";
         // Preserve any prior cached Groq summary for this repo if available, else deterministic fallback
         if (cached && validateFdePayload(cached.fde) && cached.source === "groq") {
           fdeSummary = cached.fde;
@@ -395,20 +398,21 @@ export async function ingestRepositories({
     discoveredProjects.push({
       repo: key,
       title: override?.title || repo.name,
+      category: override?.category || "study",
       rank: override?.rank ?? 50,
-      repoUrl: override?.repoUrl || repo.html_url,
+      repoUrl: override && "repoUrl" in override ? override.repoUrl : repo.html_url,
       liveUrl: override?.liveUrl ?? (repo.homepage || null),
       image: override?.image ?? null,
+      coldStartNote: override?.coldStartNote ?? null,
       stack: override?.stack || [repo.language, ...(repo.topics || [])].filter(Boolean),
       pushedAt: repo.pushed_at || new Date().toISOString(),
       latestSha,
-      summarySource: override ? "verified-override" : source,
+      summarySource: override ? "curated-override" : source,
       fde: override?.fde || fdeSummary,
     });
   }
 
-  // Ensure pinned flagship projects (e.g., Aura Music, UPI Fraud Detection, Self-Updating Portfolio)
-  // are present even if their repos are private or live-deployed outside public GitHub search
+  // Ensure pinned flagship projects (including private or standalone repos) appear in the manifest
   const seenRepos = new Set(discoveredProjects.map((p) => p.repo));
   for (const pinned of pinnedList) {
     if (!seenRepos.has(pinned.repo)) {
@@ -416,14 +420,16 @@ export async function ingestRepositories({
       discoveredProjects.push({
         repo: pinned.repo,
         title: pinned.title,
+        category: pinned.category || "featured",
         rank: pinned.rank ?? 10,
-        repoUrl: pinned.repoUrl,
+        repoUrl: "repoUrl" in pinned ? pinned.repoUrl : null,
         liveUrl: pinned.liveUrl ?? null,
         image: pinned.image ?? null,
+        coldStartNote: pinned.coldStartNote ?? null,
         stack: pinned.stack || [],
         pushedAt: existingCache?.updatedAt || new Date().toISOString(),
         latestSha: existingCache?.sha || "curated-manifest",
-        summarySource: "verified-override",
+        summarySource: "curated-override",
         fde: pinned.fde,
       });
     }

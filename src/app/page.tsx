@@ -9,7 +9,7 @@ const FDE_LOOP = [
   },
   {
     step: "02. Define",
-    detail: "Lock explicit success metrics, budget/free-tier ceilings, and failure budgets before coding.",
+    detail: "Lock explicit success metrics, free-tier budgets, and failure boundaries before coding.",
   },
   {
     step: "03. Design",
@@ -17,23 +17,23 @@ const FDE_LOOP = [
   },
   {
     step: "04. Build",
-    detail: "Ship modular fullstack and AI pipelines backed by automated schema checks and unit tests.",
+    detail: "Ship modular fullstack and AI systems backed by strict auth checks and integration tests.",
   },
   {
     step: "05. Deploy",
-    detail: "Automate CI/CD builds with pre-deploy smoke gates and documented rollback paths.",
+    detail: "Automate CI/CD builds with pre-deploy smoke gates, secret leak scans, and documented rollbacks.",
   },
   {
     step: "06. Observe",
-    detail: "Emit structured build telemetry, track cache hit rates, and surface ingestion fallback state.",
+    detail: "Verify live HTTP health, surface fallback telemetry transparently, and monitor cold-start UX.",
   },
   {
     step: "07. Adopt",
-    detail: "Optimize for real user speed—clean typography, single-page scannability, zero client bloat.",
+    detail: "Structure single-page interfaces with progressive disclosure so reviewers evaluate work fast.",
   },
   {
     step: "08. Learn",
-    detail: "Document what works badly in production, write runbooks, and iterate on measured gaps.",
+    detail: "Document known limitations candidly, prune redundant prototypes, and tighten system reliability.",
   },
 ];
 
@@ -44,19 +44,19 @@ const EXPERIENCE = [
     org: "MOUTUPS",
     status: "COMPLETED",
     bullets: [
-      "Shipped full-stack web features across React.js frontends and Node.js/Express REST backends in agile product sprints.",
-      "Implemented authentication flows, role-based access guards, and cloud-hosted database schemas.",
-      "Contributed reusable UI components, participated in code reviews, and supported CI/CD deployments.",
+      "Engineered responsive React.js interfaces and RESTful Node.js/Express endpoints across agile product sprints.",
+      "Implemented JWT authentication flows, role-based access control (RBAC), and structured cloud database schemas.",
+      "Participated in code reviews, reusable UI component standardization, and CI/CD deployment checks.",
     ],
   },
   {
     period: "2022 – 2026",
-    role: "B.Tech Computer Science & Engineering",
-    org: "Self-Directed Fullstack & AI Systems (2023–2025 Intensive)",
+    role: "B.Tech in Computer Science & Engineering",
+    org: "Undergraduate Engineering Foundation",
     status: "COMPLETED",
     bullets: [
-      "Built and deployed production-facing applications across React/Next.js, Node.js, Python ML pipelines, and browser computer vision.",
-      "Focused on practical engineering constraints: zero-cost cloud hosting, latency trade-offs, and automated GitHub CI workflows.",
+      "Built full-stack web platforms across React, Next.js, TypeScript, Node.js, Express, MongoDB, and SQLite/Postgres.",
+      "Applied computer vision (face-api.js), LLM CI pipelines, and OWASP API authorization patterns under zero-cost constraints.",
     ],
   },
 ];
@@ -64,6 +64,13 @@ const EXPERIENCE = [
 export default function HomePage() {
   const payload = projectsData as ProjectsPayload;
   const syncDate = new Date(payload.generatedAt).toISOString().slice(0, 10);
+
+  const featuredProjects = payload.projects.filter((p) => p.category !== "study");
+  const uiStudyProjects = payload.projects.filter((p) => p.category === "study");
+  const liveCount = payload.projects.filter(
+    (p) => p.fde.deploymentStatus.toUpperCase() === "LIVE"
+  ).length;
+  const curatedOnlyCount = Math.max(0, payload.projects.length - payload.metrics.reposScanned);
 
   return (
     <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
@@ -76,16 +83,16 @@ export default function HomePage() {
             </span>
             <span className="hidden sm:inline-flex items-center gap-1.5 font-mono text-[11px] rounded-full border border-emerald-500/30 bg-emerald-500/10 px-2.5 py-0.5 text-emerald-300">
               <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
-              GITHUB PAGES · AUTO-SYNCED
+              GITHUB PAGES · CI DEPLOYED
             </span>
           </div>
 
           <nav className="flex flex-wrap items-center gap-4 text-xs sm:text-sm text-slate-300">
             <a href="#projects" className="hover:text-white transition-colors">
-              Evidence
+              Projects
             </a>
-            <a href="#operating-loop" className="hover:text-white transition-colors">
-              FDE Loop
+            <a href="#ui-studies" className="hover:text-white transition-colors">
+              UI Studies
             </a>
             <a href="#experience" className="hover:text-white transition-colors">
               Experience
@@ -125,53 +132,58 @@ export default function HomePage() {
               I build fullstack &amp; AI systems that survive outside localhost.
             </h1>
             <p className="max-w-3xl text-base sm:text-lg text-slate-300 leading-relaxed">
-              This portfolio updates itself from my GitHub repositories on every push and weekly
-              schedule via GitHub Actions, caches Groq Llama 3.3 summaries by commit SHA in Git,
-              degrades cleanly without breaking builds, and discloses honest failure modes for
-              every project below.
+              Static-first Next.js portfolio deployed via GitHub Actions, pairing curated engineering write-ups with automated GitHub REST metadata ingestion, schema-checked fallbacks, and live deployments across Vercel, Render, and GitHub Pages.
             </p>
           </div>
 
-          {/* 3-Role Signal Grid + Live CI Telemetry */}
+          {/* 3-Role Signal Grid */}
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
             <div className="rounded-lg border border-[#21293a] bg-[#10141d] p-4">
-              <div className="font-mono text-xs text-sky-300 mb-1">FULLSTACK PROOF</div>
+              <div className="font-mono text-xs text-sky-300 mb-1">FULLSTACK SYSTEMS</div>
               <p className="text-sm text-slate-300">
-                React/Next.js, Node/Express, WebSockets, auth, and static-first CI architectures.
+                React/Next.js, Node/Express APIs, JWT auth, RBAC permissions, and relational data flows.
               </p>
             </div>
             <div className="rounded-lg border border-[#21293a] bg-[#10141d] p-4">
-              <div className="font-mono text-xs text-emerald-300 mb-1">AI ENGINEERING PROOF</div>
+              <div className="font-mono text-xs text-emerald-300 mb-1">AI &amp; VISION</div>
               <p className="text-sm text-slate-300">
-                Schema-validated LLM pipelines, browser CV inference, and ML anomaly classification.
+                On-device face-api.js inference, Socket.IO AI companions, and rate-limit-safe CI summarization.
               </p>
             </div>
             <div className="rounded-lg border border-[#21293a] bg-[#10141d] p-4">
-              <div className="font-mono text-xs text-amber-300 mb-1">FDE PROOF</div>
+              <div className="font-mono text-xs text-amber-300 mb-1">OPERATIONAL RIGOR</div>
               <p className="text-sm text-slate-300">
-                Smoke gates, SHA caching, hard fallbacks, runbooks, and explicit limitation logs.
+                Smoke gates, integration tests (19/19 Jest + 5/5 node --test), honest limits, and zero client secrets.
               </p>
             </div>
           </div>
 
+          {/* Honest Reconciled Sync Telemetry */}
           <div className="flex flex-wrap items-center gap-x-5 gap-y-2 rounded-lg border border-[#1c2333] bg-[#0c0f16] px-4 py-2.5 font-mono text-xs text-slate-400">
             <span>LAST SYNC: {syncDate}</span>
-            <span>REPOS SCANNED: {payload.metrics.reposScanned}</span>
-            <span>SHA CACHE HITS: {payload.metrics.cacheHits}</span>
-            <span>GROQ CALLS: {payload.metrics.groqCalls}</span>
-            <span>FALLBACKS: {payload.metrics.fallbacks}</span>
+            <span>FEATURED: {featuredProjects.length}</span>
+            <span>UI STUDIES: {uiStudyProjects.length}</span>
+            <span>LIVE APPS: {liveCount}</span>
+            <span>PUBLIC API SYNCED: {payload.metrics.reposScanned}</span>
+            <span>CURATED: {curatedOnlyCount}</span>
+            <span>
+              AI MODE:{" "}
+              {payload.metrics.groqCalls > 0
+                ? `${payload.metrics.groqCalls} GROQ LLAMA-3.3`
+                : "DETERMINISTIC FALLBACK"}
+            </span>
           </div>
         </section>
 
-        {/* Projects Section — Non-Negotiable FDE Evidence Structure */}
+        {/* Featured Engineering Projects */}
         <section id="projects" className="scroll-mt-20 space-y-6">
           <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-2 border-b border-[#1c2333] pb-4">
             <div>
               <h2 className="text-2xl font-bold text-white tracking-tight">
-                Verified Project Evidence ({payload.projects.length})
+                Featured Engineering Projects ({featuredProjects.length})
               </h2>
               <p className="text-sm text-slate-400 mt-1">
-                Every system documented across Problem → Constraints → Build → Measure → What It Does Badly → Deployment Status.
+                Problem and measured outcome upfront; expand any card for architecture, auth, constraints, and trade-offs.
               </p>
             </div>
             <span className="font-mono text-xs text-slate-500">
@@ -180,11 +192,40 @@ export default function HomePage() {
           </div>
 
           <div className="space-y-5">
-            {payload.projects.map((project, idx) => (
+            {featuredProjects.map((project, idx) => (
               <ProjectCard key={project.repo} project={project} index={idx} />
             ))}
           </div>
         </section>
+
+        {/* Collapsible UI Studies & Creative Explorations */}
+        {uiStudyProjects.length > 0 && (
+          <section id="ui-studies" className="scroll-mt-20">
+            <details className="group rounded-xl border border-[#21293a] bg-[#0c0f16]/80">
+              <summary className="flex cursor-pointer list-none flex-col sm:flex-row sm:items-center sm:justify-between gap-2 p-5 hover:bg-[#10141d] rounded-xl transition-colors">
+                <div>
+                  <h2 className="text-lg sm:text-xl font-bold text-white tracking-tight flex items-center gap-2">
+                    <span>UI Studies, 3D &amp; Motion Explorations ({uiStudyProjects.length})</span>
+                  </h2>
+                  <p className="text-xs sm:text-sm text-slate-400 mt-1">
+                    Interactive Three.js portfolios, GSAP scroll choreography clones, and editorial responsive layouts (expand to inspect).
+                  </p>
+                </div>
+                <span className="font-mono text-xs text-sky-300 shrink-0 group-open:hidden">
+                  Expand {uiStudyProjects.length} studies ▾
+                </span>
+                <span className="font-mono text-xs text-slate-400 shrink-0 hidden group-open:inline">
+                  Collapse ▴
+                </span>
+              </summary>
+              <div className="space-y-5 border-t border-[#1c2333] p-5">
+                {uiStudyProjects.map((project, idx) => (
+                  <ProjectCard key={project.repo} project={project} index={idx} />
+                ))}
+              </div>
+            </details>
+          </section>
+        )}
 
         {/* FDE Operating Loop */}
         <section id="operating-loop" className="scroll-mt-20 space-y-5">
@@ -193,7 +234,7 @@ export default function HomePage() {
               How I Operate — The FDE Loop
             </h2>
             <p className="text-sm text-slate-400 mt-1">
-              Engineering systems end-to-end from problem discovery to production observation and iteration.
+              Engineering systems end-to-end from discovery to production observation and honest trade-off tracking.
             </p>
           </div>
 
@@ -218,7 +259,7 @@ export default function HomePage() {
         <section id="experience" className="scroll-mt-20 space-y-5">
           <div className="border-b border-[#1c2333] pb-4">
             <h2 className="text-2xl font-bold text-white tracking-tight">
-              Experience &amp; Foundation
+              Experience &amp; Education
             </h2>
           </div>
 
@@ -238,7 +279,7 @@ export default function HomePage() {
                     </h3>
                     <div className="text-sm text-sky-300">{item.org}</div>
                   </div>
-                  <span className="font-mono text-[11px] rounded border border-sky-500/40 bg-sky-500/10 px-2 py-0.5 text-sky-300">
+                  <span className="font-mono text-[11px] rounded border border-slate-500/40 bg-slate-500/10 px-2 py-0.5 text-slate-300">
                     {item.status}
                   </span>
                 </div>
@@ -252,19 +293,19 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* Direct Contact Footer */}
+        {/* Recruiter-Focused Contact Footer */}
         <footer
           id="contact"
           className="scroll-mt-20 rounded-xl border border-[#21293a] bg-[#10141d] p-6 space-y-4"
         >
-          <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
-            <div>
-              <h2 className="text-xl font-bold text-white">Direct Contact</h2>
-              <p className="text-sm text-slate-400 mt-1">
-                Zero contact-form backend dependencies. Reach out directly for Fullstack, AI, or FDE roles.
+          <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+            <div className="space-y-1">
+              <h2 className="text-xl font-bold text-white">Get in Touch</h2>
+              <p className="text-sm text-slate-300">
+                Open to Fullstack, AI &amp; Forward Deployed Engineer roles · Based in India (IST) · Open to remote &amp; relocation.
               </p>
             </div>
-            <div className="flex flex-wrap gap-2.5 text-xs sm:text-sm">
+            <div className="flex flex-wrap gap-2.5 text-xs sm:text-sm shrink-0">
               <a
                 href="mailto:gaurunnati01@gmail.com"
                 className="rounded-md border border-emerald-500/40 bg-emerald-500/10 px-3.5 py-2 font-medium text-emerald-200 hover:bg-emerald-500/20 transition-colors"
@@ -275,7 +316,7 @@ export default function HomePage() {
                 href="https://www.linkedin.com/in/unnatigaur01-developer"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="rounded-md border border-[#2b354b] bg-[#151b26] px-3.5 py-2 font-medium text-slate-200 hover:border-slate-500 transition-colors"
+                className="rounded-md border border-sky-500/40 bg-sky-500/10 px-3.5 py-2 font-medium text-sky-200 hover:bg-sky-500/20 transition-colors"
               >
                 LinkedIn ↗
               </a>
@@ -290,9 +331,16 @@ export default function HomePage() {
             </div>
           </div>
 
-          <div className="pt-3 border-t border-[#1c2333] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 font-mono text-[11px] text-slate-500">
-            <span>HOSTED ON GITHUB PAGES · STATIC EXPORT · ZERO CLIENT SECRETS</span>
-            <span>© {new Date().getFullYear()} UNNATI GAUR</span>
+          <div className="border-t border-[#1c2333] pt-3 flex flex-wrap items-center justify-between gap-2 font-mono text-xs text-slate-500">
+            <span>Unnati Gaur · Next.js Static Export + GitHub Actions</span>
+            <a
+              href="https://github.com/gaurunnati01-dev/gaurunnati01-dev.github.io/blob/main/RUNBOOK.md"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-slate-300 transition-colors"
+            >
+              Operational Runbook (RUNBOOK.md) ↗
+            </a>
           </div>
         </footer>
       </main>

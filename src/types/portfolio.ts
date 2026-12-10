@@ -5,20 +5,22 @@ export interface FdeEvidence {
   build: string;
   measure: string;
   limitations: string;
-  deploymentStatus: "SHIPPED" | "ACTIVE" | "BUILDING" | string;
+  deploymentStatus: "LIVE" | "CODE ONLY" | "PRIVATE / ARCHIVE" | string;
 }
 
 export interface PortfolioProject {
   repo: string;
   title: string;
+  category?: "featured" | "study";
   rank: number;
-  repoUrl: string;
+  repoUrl: string | null;
   liveUrl: string | null;
   image?: string | null;
+  coldStartNote?: string | null;
   stack: string[];
   pushedAt: string;
   latestSha: string;
-  summarySource: "verified-override" | "groq" | "cached-stale" | "fallback" | string;
+  summarySource: "curated-override" | "groq" | "cached-stale" | "fallback" | string;
   fde: FdeEvidence;
 }
 
@@ -27,9 +29,11 @@ export interface ProjectsPayload {
   owner: string;
   metrics: {
     reposScanned: number;
+    curatedCount: number;
     cacheHits: number;
     groqCalls: number;
     fallbacks: number;
+    lastFallbackReason?: string | null;
     githubApiAvailable: boolean;
     durationMs: number;
   };

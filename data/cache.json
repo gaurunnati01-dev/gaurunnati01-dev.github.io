@@ -1,7 +1,7 @@
 {
   "gaurunnati01-dev/my-3d-portfolio": {
     "sha": "ced161c1689f05e68b05ce6d32ad63000217a633",
-    "updatedAt": "2026-12-07T18:10:16.690Z",
+    "updatedAt": "2026-12-10T14:04:34.426Z",
     "source": "fallback",
     "model": null,
     "fde": {
@@ -9,14 +9,14 @@
       "problem": "This is my portfolio",
       "constraints": "Public GitHub repository (JavaScript); built under zero-cost open-source/free-tier constraints.",
       "build": "Implemented in JavaScript and published to GitHub.",
-      "measure": "Automated runtime metrics not yet instrumented; verified via repository build and source inspection.",
-      "limitations": "Auto-ingested fallback summary (AI summarization unavailable or skipped); see repository README for deep technical nuances.",
-      "deploymentStatus": "SHIPPED"
+      "measure": "Runtime benchmarks not yet instrumented in repository README.",
+      "limitations": "Metadata fallback summary used (AI summarization skipped or unavailable); see repository README for details.",
+      "deploymentStatus": "LIVE"
     }
   },
   "gaurunnati01-dev/UI-clone-of-rejouice-": {
     "sha": "facf3f38da25204f7d321f6f9c9c861b76eacdbf",
-    "updatedAt": "2026-12-07T18:10:17.347Z",
+    "updatedAt": "2026-12-10T14:04:35.697Z",
     "source": "fallback",
     "model": null,
     "fde": {
@@ -24,14 +24,14 @@
       "problem": "it is a animated and attractive one.",
       "constraints": "Public GitHub repository (TypeScript); built under zero-cost open-source/free-tier constraints.",
       "build": "Implemented in TypeScript and published to GitHub.",
-      "measure": "Automated runtime metrics not yet instrumented; verified via repository build and source inspection.",
-      "limitations": "Auto-ingested fallback summary (AI summarization unavailable or skipped); see repository README for deep technical nuances.",
-      "deploymentStatus": "SHIPPED"
+      "measure": "Runtime benchmarks not yet instrumented in repository README.",
+      "limitations": "Metadata fallback summary used (AI summarization skipped or unavailable); see repository README for details.",
+      "deploymentStatus": "LIVE"
     }
   },
   "gaurunnati01-dev/locomotive-scroll-website": {
     "sha": "cca64c47a020c4ad90d37827062c5af62a5a279d",
-    "updatedAt": "2026-12-07T18:10:18.052Z",
+    "updatedAt": "2026-12-10T14:04:36.832Z",
     "source": "fallback",
     "model": null,
     "fde": {
@@ -39,14 +39,14 @@
       "problem": "showing Parallex Effect; Smooth Scrolling ;etc",
       "constraints": "Public GitHub repository (HTML); built under zero-cost open-source/free-tier constraints.",
       "build": "Implemented in HTML and published to GitHub.",
-      "measure": "Automated runtime metrics not yet instrumented; verified via repository build and source inspection.",
-      "limitations": "Auto-ingested fallback summary (AI summarization unavailable or skipped); see repository README for deep technical nuances.",
-      "deploymentStatus": "ACTIVE"
+      "measure": "Runtime benchmarks not yet instrumented in repository README.",
+      "limitations": "Metadata fallback summary used (AI summarization skipped or unavailable); see repository README for details.",
+      "deploymentStatus": "CODE ONLY"
     }
   },
   "gaurunnati01-dev/demo-portfolio": {
     "sha": "0625fa25739d2841b73b15c2f5525b6df4e8bd54",
-    "updatedAt": "2026-12-07T18:10:15.872Z",
+    "updatedAt": "2026-12-10T14:04:32.979Z",
     "source": "fallback",
     "model": null,
     "fde": {
@@ -54,9 +54,9 @@
       "problem": "A collection of mock and personal projects created  to showcase the abilities.",
       "constraints": "Public GitHub repository (HTML); built under zero-cost open-source/free-tier constraints.",
       "build": "Implemented in HTML and published to GitHub.",
-      "measure": "Automated runtime metrics not yet instrumented; verified via repository build and source inspection.",
-      "limitations": "Auto-ingested fallback summary (AI summarization unavailable or skipped); see repository README for deep technical nuances.",
-      "deploymentStatus": "ACTIVE"
+      "measure": "Runtime benchmarks not yet instrumented in repository README.",
+      "limitations": "Metadata fallback summary used (AI summarization skipped or unavailable); see repository README for details.",
+      "deploymentStatus": "CODE ONLY"
     }
   }
 }

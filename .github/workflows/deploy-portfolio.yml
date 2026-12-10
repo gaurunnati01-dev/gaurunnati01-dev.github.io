@@ -56,7 +56,11 @@ jobs:
           GITHUB_USERNAME: gaurunnati01-dev
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           FORCE_REFRESH: ${{ github.event.inputs.force_refresh || 'false' }}
-        run: node scripts/ingest-repos.mjs
+        run: |
+          if [ -z "$GROQ_API_KEY" ]; then
+            echo "::warning::GROQ_API_KEY repository secret is empty during build job; ingest will use deterministic fallbacks. Check Settings -> Secrets and variables -> Actions -> Repository secrets."
+          fi
+          node scripts/ingest-repos.mjs
 
       - name: Commit updated SHA cache back to main
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
