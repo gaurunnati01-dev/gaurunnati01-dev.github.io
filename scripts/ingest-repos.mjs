@@ -3,7 +3,11 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const GROQ_ENDPOINT = "https://api.groq.com/openai/v1/chat/completions";
-const GROQ_MODEL = "llama-3.3-70b-versatile";
+const GROQ_MODELS = [
+  "llama-3.3-70b-versatile",
+  "llama-3.1-8b-instant",
+  "meta-llama/llama-4-scout-17b-16e-instruct",
+];
 const MAX_README_CHARS = 2500;
 const MAX_PROJECTS = 12;
 const REQUEST_TIMEOUT_MS = 15000;
@@ -140,79 +144,95 @@ export async function summarizeWithGroq({ repo, readmeText, apiKey, fetchImpl = 
     readme_excerpt: truncatedReadme,
   });
 
-  const maxAttempts = 2;
-  for (let attempt = 1; attempt <= maxAttempts; attempt++) {
-    try {
-      const response = await fetchImpl(GROQ_ENDPOINT, {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          Authorization: `Bearer ${apiKey.trim()}`,
-        },
-        body: JSON.stringify({
-          model: GROQ_MODEL,
-          temperature: 0.2,
-          max_tokens: 550,
-          response_format: { type: "json_object" },
-          messages: [
-            { role: "system", content: systemPrompt },
-            { role: "user", content: userPrompt },
-          ],
-        }),
-        signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS),
-      });
+  let lastReason = "exhausted_retries";
+  let usedModel = GROQ_MODELS[0];
 
-      if (response.status === 429 || response.status >= 500) {
+  for (const modelId of GROQ_MODELS) {
+    usedModel = modelId;
+    const maxAttempts = 2;
+    for (let attempt = 1; attempt <= maxAttempts; attempt++) {
+      try {
+        const response = await fetchImpl(GROQ_ENDPOINT, {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            Authorization: `Bearer ${apiKey.trim()}`,
+          },
+          body: JSON.stringify({
+            model: modelId,
+            temperature: 0.2,
+            max_tokens: 550,
+            response_format: { type: "json_object" },
+            messages: [
+              { role: "system", content: systemPrompt },
+              { role: "user", content: userPrompt },
+            ],
+          }),
+          signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS),
+        });
+
+        if (response.status === 429 || response.status >= 500) {
+          lastReason = `http_${response.status}`;
+          if (attempt < maxAttempts) {
+            await new Promise((r) => setTimeout(r, 1500 * attempt));
+            continue;
+          }
+          return { ok: false, reason: lastReason };
+        }
+
+        if (response.status === 404) {
+          const errJson = await response.json().catch(() => ({}));
+          lastReason = `http_404:${errJson?.error?.code || modelId}`;
+          break; // try next model in GROQ_MODELS
+        }
+
+        if (!response.ok) {
+          const errJson = await response.json().catch(() => ({}));
+          return { ok: false, reason: `http_${response.status}:${errJson?.error?.code || "error"}` };
+        }
+
+        const data = await response.json();
+        const content = data?.choices?.[0]?.message?.content;
+        if (!content) return { ok: false, reason: "empty_content" };
+
+        const parsed = JSON.parse(content);
+        if (!validateFdePayload(parsed)) {
+          return { ok: false, reason: "invalid_schema" };
+        }
+
+        const normalizedStatus = ["LIVE", "CODE ONLY", "PRIVATE / ARCHIVE"].includes(
+          String(parsed.deploymentStatus).toUpperCase()
+        )
+          ? String(parsed.deploymentStatus).toUpperCase()
+          : repo.homepage
+            ? "LIVE"
+            : "CODE ONLY";
+
+        return {
+          ok: true,
+          model: usedModel,
+          fde: {
+            tagline: parsed.tagline.trim(),
+            problem: parsed.problem.trim(),
+            constraints: parsed.constraints.trim(),
+            build: parsed.build.trim(),
+            measure: parsed.measure.trim(),
+            limitations: parsed.limitations.trim(),
+            deploymentStatus: normalizedStatus,
+          },
+        };
+      } catch (err) {
+        lastReason = err?.name || "request_error";
         if (attempt < maxAttempts) {
-          await new Promise((r) => setTimeout(r, 1500 * attempt));
+          await new Promise((r) => setTimeout(r, 1000 * attempt));
           continue;
         }
-        return { ok: false, reason: `http_${response.status}` };
+        return { ok: false, reason: lastReason };
       }
-
-      if (!response.ok) {
-        return { ok: false, reason: `http_${response.status}` };
-      }
-
-      const data = await response.json();
-      const content = data?.choices?.[0]?.message?.content;
-      if (!content) return { ok: false, reason: "empty_content" };
-
-      const parsed = JSON.parse(content);
-      if (!validateFdePayload(parsed)) {
-        return { ok: false, reason: "invalid_schema" };
-      }
-
-      const normalizedStatus = ["LIVE", "CODE ONLY", "PRIVATE / ARCHIVE"].includes(
-        String(parsed.deploymentStatus).toUpperCase()
-      )
-        ? String(parsed.deploymentStatus).toUpperCase()
-        : repo.homepage
-          ? "LIVE"
-          : "CODE ONLY";
-
-      return {
-        ok: true,
-        fde: {
-          tagline: parsed.tagline.trim(),
-          problem: parsed.problem.trim(),
-          constraints: parsed.constraints.trim(),
-          build: parsed.build.trim(),
-          measure: parsed.measure.trim(),
-          limitations: parsed.limitations.trim(),
-          deploymentStatus: normalizedStatus,
-        },
-      };
-    } catch (err) {
-      if (attempt < maxAttempts) {
-        await new Promise((r) => setTimeout(r, 1000 * attempt));
-        continue;
-      }
-      return { ok: false, reason: err?.name || "request_error" };
     }
   }
 
-  return { ok: false, reason: "exhausted_retries" };
+  return { ok: false, reason: lastReason };
 }
 
 async function fetchGitHubJson(url, token, fetchImpl) {
@@ -390,7 +410,7 @@ export async function ingestRepositories({
         updatedAt: new Date().toISOString(),
         source,
         fallbackReason: source === "groq" ? null : groqResult.reason,
-        model: source === "groq" ? GROQ_MODEL : null,
+        model: source === "groq" ? groqResult.model || GROQ_MODELS[0] : null,
         fde: fdeSummary,
       };
     }
