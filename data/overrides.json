@@ -60,20 +60,20 @@
     },
     {
       "repo": "gaurunnati01-dev/MobileApp",
-      "title": "Chaudhary Mobile Centre — E-Commerce & Repair App",
+      "title": "U-GAUR — Everyday E-Commerce & Instant Delivery App",
       "category": "featured",
       "rank": 4,
       "repoUrl": "https://github.com/gaurunnati01-dev/MobileApp",
       "liveUrl": "https://chaudhary-mobile-centre.vercel.app/",
       "image": "/images/projects/mobile-app.png",
-      "stack": ["React 18", "Material UI v5", "Framer Motion", "React Router v6", "React Slick", "Axios"],
+      "stack": ["React 18", "DummyJSON API", "Tailwind CSS", "Framer Motion", "React Router v6", "Context API"],
       "fde": {
-        "tagline": "Multi-route mobile retail storefront and repair booking web app with cart state and dark/light theming.",
-        "problem": "Combines product browsing, offer discovery, shopping cart checkout, and device repair scheduling in one storefront.",
-        "constraints": "Client-side Create React App deployment on Vercel with Context API state (AuthContext, CartContext) and wildcard SPA route fallback.",
-        "build": "Implemented multi-route storefront (Home, Products, ProductDetail, Offers, Cart, Checkout, RepairService), MUI dark/light theming, Framer Motion offer slider, and resolved ESLint preset build blockers.",
-        "measure": "Production bundle compiles with 0 errors (257.88 kB gzipped main.js) and serves live across routes on Vercel.",
-        "limitations": "Checkout/order persistence uses client/mock handlers rather than an attached payment gateway or managed backend database.",
+        "tagline": "Amazon/Flipkart-inspired storefront powered by a live product catalog API, pincode SLA estimation, EMI breakdown, and signature motion scenes.",
+        "problem": "Delivers fast product discovery, side-by-side spec comparison, pincode delivery verification, and multi-step cart checkout in a cohesive everyday retail experience.",
+        "constraints": "Zero-cost client-side SPA deployed on Vercel with live DummyJSON API fetch, offline seed catalog fallback, and persistent localStorage cart state.",
+        "build": "Rebuilt into U-GAUR with SF Pro Display typography, warm editorial surfaces, Pond Ripple + Photo Trail + 3D Book Flip hero scenes, 2-product compare tray, and pincode SLA/COD checks.",
+        "measure": "Production React build compiles with 0 errors and serves live across routes on Vercel with live API hydration plus offline fallback.",
+        "limitations": "Checkout/order persistence uses client storage rather than an attached payment gateway or managed backend database.",
         "deploymentStatus": "LIVE"
       }
     },

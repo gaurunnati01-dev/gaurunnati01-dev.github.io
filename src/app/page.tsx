@@ -53,7 +53,7 @@ const EXPERIENCE = [
   {
     period: "Aug. 2022 – May 2026",
     role: "B.Tech in Computer Science & Engineering",
-    org: "Kothiwal Institute of Technology and Professional Studies (KITPS), Moradabad · AKTU",
+    org: "Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow",
     status: "CGPA 7.45/10",
     bullets: [
       "CGPA: 7.45 / 10 (74.5%, First Division) — Coursework: DSA, Databases (DBMS), OS, Computer Networks, Software Engineering, and ML.",

@@ -49,7 +49,10 @@ export function ProjectCard({
   ];
 
   return (
-    <article className="rounded-xl border border-[#21293a] bg-[#10141d] p-5 sm:p-6 transition-colors hover:border-slate-600">
+    <article
+      className="card-lift animate-fade-up rounded-xl border border-[#21293a] bg-[#10141d] p-5 sm:p-6 hover:border-slate-500/70"
+      style={{ animationDelay: `${Math.min(index * 70, 350)}ms` }}
+    >
       {/* Card Header */}
       <div className="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between border-b border-[#1c2333] pb-4">
         <div className="space-y-1.5">
