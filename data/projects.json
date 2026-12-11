@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T16:55:49.140Z",
+  "generatedAt": "2026-12-11T17:40:42.201Z",
   "owner": "gaurunnati01-dev",
   "metrics": {
     "reposScanned": 9,
@@ -9,7 +9,7 @@
     "fallbacks": 9,
     "lastFallbackReason": "http_404:model_not_found",
     "githubApiAvailable": true,
-    "durationMs": 5714
+    "durationMs": 4741
   },
   "projects": [
     {
@@ -61,8 +61,8 @@
         "Express",
         "JWT RBAC"
       ],
-      "pushedAt": "2026-12-10T18:36:05Z",
-      "latestSha": "e2c998cbf51b6b4edaea4a191322e194d09b4750",
+      "pushedAt": "2026-12-11T17:37:30Z",
+      "latestSha": "e11f853166edd44af2fac0778863068a99df046e",
       "summarySource": "curated-override",
       "fde": {
         "tagline": "Role-based team operations portal unifying task delegation, leave accounting, blockers, KPI metrics, CSV exports, and shared docs.",
@@ -91,7 +91,7 @@
         "GitHub Actions",
         "Groq Llama 3.3"
       ],
-      "pushedAt": "2026-12-11T16:55:49.140Z",
+      "pushedAt": "2026-12-11T17:40:42.201Z",
       "latestSha": "curated-manifest",
       "summarySource": "curated-override",
       "fde": {
@@ -121,8 +121,8 @@
         "Material UI v5",
         "Context API"
       ],
-      "pushedAt": "2026-12-10T18:31:05Z",
-      "latestSha": "cb39b0ce8b370120bdcf1ee44d1b6a35ac586080",
+      "pushedAt": "2026-12-11T17:37:43Z",
+      "latestSha": "c8311911d9a818709ba7f30dd76e3ec8ad88dbd3",
       "summarySource": "curated-override",
       "fde": {
         "tagline": "Amazon/Flipkart-inspired marketplace powered by a 194-item live catalog API, India Postal Pincode SLA verification, Lightning Deals, variant choices, and an interactive Payment Gateway.",
@@ -151,8 +151,8 @@
         "cobe",
         "Tailwind CSS v4"
       ],
-      "pushedAt": "2026-12-11T16:54:23Z",
-      "latestSha": "cc9e44b6a2d89be09707afdea75ce6f530a9d685",
+      "pushedAt": "2026-12-11T17:37:39Z",
+      "latestSha": "8de9724587dc67e323ac720f4d3899a61d0851b7",
       "summarySource": "curated-override",
       "fde": {
         "tagline": "Interactive WebGL astronaut mountain hero with searchable project explorer and detail modals.",
@@ -295,7 +295,7 @@
         "Tailwind CSS",
         "HTML5"
       ],
-      "pushedAt": "2026-12-11T16:55:49.140Z",
+      "pushedAt": "2026-12-11T17:40:42.201Z",
       "latestSha": "curated-manifest",
       "summarySource": "curated-override",
       "fde": {
