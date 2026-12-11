@@ -2,7 +2,7 @@
 
 **Document Status:** Approved (Modified Path B — Next.js Static Export + CI Build-Time Ingestion)  
 **Owner:** Unnati Gaur (`gaurunnati01-dev`)  
-**Target Roles:** Fullstack Developer · AI Engineer · Forward Deployed Engineer (FDE)  
+**Target Roles:** SDE · Fullstack Developer · AI Engineer · Forward Deployed Engineer (FDE)  
 **Target Live URL:** `https://gaurunnati01-dev.github.io/`
 
 ---
@@ -164,7 +164,7 @@ This system cleanly separates three distinct GitHub repositories so build artifa
 A separate deliverable strictly for the special profile repository `gaurunnati01-dev/gaurunnati01-dev`.
 
 * **Ordered Sections:**
-  1. **One-line positioning statement:** Role positioning covering Fullstack Developer · AI Engineer · Forward Deployed Engineer + evidence-first hook.
+  1. **One-line positioning statement:** Role positioning covering SDE · Fullstack Developer · AI Engineer · Forward Deployed Engineer (FDE) + evidence-first hook.
   2. **What I've built:** 3–5 concise project entries with verified outcomes/metrics and status states (`SHIPPED`, `ACTIVE`, `BUILDING`).
   3. **How I operate:** The 8-step FDE loop (`Discover → Define → Design → Build → Deploy → Observe → Adopt → Learn`) mapped to concrete engineering practices.
   4. **Current focus (Updated Quarterly):** Active engineering/AI reliability focus areas for the current quarter.

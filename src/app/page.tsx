@@ -117,6 +117,9 @@ export default function HomePage() {
         {/* Hero / Role Positioning */}
         <section className="space-y-6">
           <div className="flex flex-wrap gap-2 font-mono text-xs">
+            <span className="rounded border border-[#2b354b] bg-[#10141d] px-2.5 py-1 text-purple-300">
+              SDE / SOFTWARE ENGINEER
+            </span>
             <span className="rounded border border-[#2b354b] bg-[#10141d] px-2.5 py-1 text-sky-300">
               FULLSTACK DEVELOPER
             </span>
@@ -124,7 +127,7 @@ export default function HomePage() {
               AI ENGINEER
             </span>
             <span className="rounded border border-[#2b354b] bg-[#10141d] px-2.5 py-1 text-amber-300">
-              FORWARD DEPLOYED ENGINEER
+              FORWARD DEPLOYED ENGINEER (FDE)
             </span>
           </div>
 
@@ -133,26 +136,26 @@ export default function HomePage() {
               I build fullstack &amp; AI systems that survive outside localhost.
             </h1>
             <p className="max-w-3xl text-base sm:text-lg text-slate-300 leading-relaxed">
-              Static-first Next.js portfolio deployed via GitHub Actions, pairing curated engineering write-ups with automated GitHub REST metadata ingestion, schema-checked fallbacks, and live deployments across Vercel, Render, and GitHub Pages.
+              B.Tech CSE &apos;26 graduate &amp; former Full-Stack Intern at Moutups (completed), targeting full-time <strong className="text-white font-medium">SDE</strong>, <strong className="text-white font-medium">Fullstack Developer</strong>, <strong className="text-white font-medium">AI Engineer</strong>, and <strong className="text-white font-medium">FDE</strong> roles. Static-first Next.js portfolio pairing curated engineering write-ups with automated GitHub REST metadata ingestion, schema-checked fallbacks, and live deployments.
             </p>
           </div>
 
           {/* 3-Role Signal Grid */}
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
             <div className="rounded-lg border border-[#21293a] bg-[#10141d] p-4">
-              <div className="font-mono text-xs text-sky-300 mb-1">FULLSTACK SYSTEMS</div>
+              <div className="font-mono text-xs text-sky-300 mb-1">SDE &amp; FULLSTACK SYSTEMS</div>
               <p className="text-sm text-slate-300">
-                React/Next.js, Node/Express APIs, JWT auth, RBAC permissions, and relational data flows.
+                React/Next.js, Node/Express &amp; Python APIs, JWT auth, RBAC permissions, and relational data flows.
               </p>
             </div>
             <div className="rounded-lg border border-[#21293a] bg-[#10141d] p-4">
-              <div className="font-mono text-xs text-emerald-300 mb-1">AI &amp; VISION</div>
+              <div className="font-mono text-xs text-emerald-300 mb-1">AI &amp; VISION ENGINEERING</div>
               <p className="text-sm text-slate-300">
                 On-device face-api.js inference, Socket.IO AI companions, and rate-limit-safe CI summarization.
               </p>
             </div>
             <div className="rounded-lg border border-[#21293a] bg-[#10141d] p-4">
-              <div className="font-mono text-xs text-amber-300 mb-1">OPERATIONAL RIGOR</div>
+              <div className="font-mono text-xs text-amber-300 mb-1">FDE &amp; OPERATIONAL RIGOR</div>
               <p className="text-sm text-slate-300">
                 Smoke gates, integration tests (19/19 Jest + 5/5 node --test), honest limits, and zero client secrets.
               </p>
@@ -303,7 +306,7 @@ export default function HomePage() {
             <div className="space-y-1">
               <h2 className="text-xl font-bold text-white">Get in Touch</h2>
               <p className="text-sm text-slate-300">
-                Open to Fullstack, AI &amp; Forward Deployed Engineer roles · Available immediately (full-time, no notice period) · Aligarh, UP · Open to remote &amp; relocation (Bangalore / pan-India).
+                Open to full-time SDE, Fullstack Developer, AI Engineer &amp; Forward Deployed Engineer (FDE) roles · Completed Full-Stack Internship (Moutups) · Available immediately (no notice period) · Aligarh, UP · Open to remote &amp; relocation (Bangalore / pan-India).
               </p>
             </div>
             <div className="flex flex-wrap gap-2.5 text-xs sm:text-sm shrink-0">

@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Unnati Gaur — Fullstack · AI Engineer · Forward Deployed Engineer",
+  title: "Unnati Gaur — SDE · Fullstack Developer · AI Engineer · Forward Deployed Engineer",
   description:
-    "Self-updating, evidence-first engineering portfolio by Unnati Gaur. Fullstack systems, AI pipelines, and forward-deployed operational rigor.",
+    "Evidence-first engineering portfolio by Unnati Gaur — SDE, Fullstack Developer, AI Engineer & Forward Deployed Engineer (FDE). Completed Full-Stack Internship at Moutups; shipping fullstack systems, AI pipelines, and operational rigor.",
 };
 
 export default function RootLayout({
