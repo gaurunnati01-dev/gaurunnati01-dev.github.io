@@ -1,7 +1,7 @@
 {
   "gaurunnati01-dev/my-3d-portfolio": {
-    "sha": "644261858b7ff3585253f9819f2e3707a60728b6",
-    "updatedAt": "2026-12-10T18:39:20.667Z",
+    "sha": "1f1ecaeb03360645253d591f887249690314c0fb",
+    "updatedAt": "2026-12-11T16:55:44.287Z",
     "source": "fallback",
     "fallbackReason": "http_404:model_not_found",
     "model": null,
@@ -17,7 +17,7 @@
   },
   "gaurunnati01-dev/UI-clone-of-rejouice-": {
     "sha": "facf3f38da25204f7d321f6f9c9c861b76eacdbf",
-    "updatedAt": "2026-12-10T18:39:21.879Z",
+    "updatedAt": "2026-12-11T16:55:47.294Z",
     "source": "fallback",
     "fallbackReason": "http_404:model_not_found",
     "model": null,
@@ -33,7 +33,7 @@
   },
   "gaurunnati01-dev/locomotive-scroll-website": {
     "sha": "cca64c47a020c4ad90d37827062c5af62a5a279d",
-    "updatedAt": "2026-12-10T18:39:22.616Z",
+    "updatedAt": "2026-12-11T16:55:48.603Z",
     "source": "fallback",
     "fallbackReason": "http_404:model_not_found",
     "model": null,
@@ -49,7 +49,7 @@
   },
   "gaurunnati01-dev/demo-portfolio": {
     "sha": "0625fa25739d2841b73b15c2f5525b6df4e8bd54",
-    "updatedAt": "2026-12-10T18:39:21.286Z",
+    "updatedAt": "2026-12-11T16:55:46.568Z",
     "source": "fallback",
     "fallbackReason": "http_404:model_not_found",
     "model": null,
@@ -58,6 +58,86 @@
       "problem": "A collection of mock and personal projects created  to showcase the abilities.",
       "constraints": "Public GitHub repository (HTML); built under zero-cost open-source/free-tier constraints.",
       "build": "Implemented in HTML and published to GitHub.",
+      "measure": "Runtime benchmarks not yet instrumented in repository README.",
+      "limitations": "Metadata fallback summary used (AI summarization skipped or unavailable); see repository README for details.",
+      "deploymentStatus": "CODE ONLY"
+    }
+  },
+  "gaurunnati01-dev/it-s-me": {
+    "sha": "cc9e44b6a2d89be09707afdea75ce6f530a9d685",
+    "updatedAt": "2026-12-11T16:55:44.806Z",
+    "source": "fallback",
+    "fallbackReason": "http_404:model_not_found",
+    "model": null,
+    "fde": {
+      "tagline": "about me",
+      "problem": "about me",
+      "constraints": "Public GitHub repository (JavaScript); built under zero-cost open-source/free-tier constraints.",
+      "build": "Implemented in JavaScript and published to GitHub.",
+      "measure": "Runtime benchmarks not yet instrumented in repository README.",
+      "limitations": "Metadata fallback summary used (AI summarization skipped or unavailable); see repository README for details.",
+      "deploymentStatus": "LIVE"
+    }
+  },
+  "gaurunnati01-dev/management-system-in-small-group": {
+    "sha": "e2c998cbf51b6b4edaea4a191322e194d09b4750",
+    "updatedAt": "2026-12-11T16:55:45.310Z",
+    "source": "fallback",
+    "fallbackReason": "http_404:model_not_found",
+    "model": null,
+    "fde": {
+      "tagline": "This is a kind of todo-list in which a admin gives task to their employees.further using that piece of code we can make a working system",
+      "problem": "This is a kind of todo-list in which a admin gives task to their employees.further using that piece of code we can make a working system",
+      "constraints": "Public GitHub repository (JavaScript); built under zero-cost open-source/free-tier constraints.",
+      "build": "Implemented in JavaScript and published to GitHub.",
+      "measure": "Runtime benchmarks not yet instrumented in repository README.",
+      "limitations": "Metadata fallback summary used (AI summarization skipped or unavailable); see repository README for details.",
+      "deploymentStatus": "CODE ONLY"
+    }
+  },
+  "gaurunnati01-dev/MobileApp": {
+    "sha": "cb39b0ce8b370120bdcf1ee44d1b6a35ac586080",
+    "updatedAt": "2026-12-11T16:55:45.914Z",
+    "source": "fallback",
+    "fallbackReason": "http_404:model_not_found",
+    "model": null,
+    "fde": {
+      "tagline": "This project was bootstrapped with Create React App.",
+      "problem": "This project was bootstrapped with Create React App.",
+      "constraints": "Public GitHub repository (JavaScript); built under zero-cost open-source/free-tier constraints.",
+      "build": "Implemented in JavaScript and published to GitHub.",
+      "measure": "Runtime benchmarks not yet instrumented in repository README.",
+      "limitations": "Metadata fallback summary used (AI summarization skipped or unavailable); see repository README for details.",
+      "deploymentStatus": "LIVE"
+    }
+  },
+  "gaurunnati01-dev/face-expression-detector-music-player": {
+    "sha": "42e4b84a95669b580adf8a5465d783aaa683d197",
+    "updatedAt": "2026-12-11T16:55:47.835Z",
+    "source": "fallback",
+    "fallbackReason": "http_404:model_not_found",
+    "model": null,
+    "fde": {
+      "tagline": "It play songs by detecting the face expresssion  of the user.",
+      "problem": "It play songs by detecting the face expresssion  of the user.",
+      "constraints": "Public GitHub repository (JavaScript); built under zero-cost open-source/free-tier constraints.",
+      "build": "Implemented in JavaScript and published to GitHub.",
+      "measure": "Runtime benchmarks not yet instrumented in repository README.",
+      "limitations": "Metadata fallback summary used (AI summarization skipped or unavailable); see repository README for details.",
+      "deploymentStatus": "LIVE"
+    }
+  },
+  "gaurunnati01-dev/pravaha": {
+    "sha": "2026-12-10T17:51:45Z",
+    "updatedAt": "2026-12-11T16:55:49.140Z",
+    "source": "fallback",
+    "fallbackReason": "http_404:model_not_found",
+    "model": null,
+    "fde": {
+      "tagline": "Repository hosted on GitHub; detailed architectural README pending.",
+      "problem": "Repository hosted on GitHub; detailed architectural README pending.",
+      "constraints": "Public GitHub repository (Web / Software); built under zero-cost open-source/free-tier constraints.",
+      "build": "Implemented in Web / Software and published to GitHub.",
       "measure": "Runtime benchmarks not yet instrumented in repository README.",
       "limitations": "Metadata fallback summary used (AI summarization skipped or unavailable); see repository README for details.",
       "deploymentStatus": "CODE ONLY"

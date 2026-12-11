@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-10T18:39:22.616Z",
+  "generatedAt": "2026-12-11T16:55:49.140Z",
   "owner": "gaurunnati01-dev",
   "metrics": {
-    "reposScanned": 4,
+    "reposScanned": 9,
     "curatedCount": 10,
     "cacheHits": 0,
     "groqCalls": 0,
-    "fallbacks": 4,
+    "fallbacks": 9,
     "lastFallbackReason": "http_404:model_not_found",
     "githubApiAvailable": true,
-    "durationMs": 3071
+    "durationMs": 5714
   },
   "projects": [
     {
@@ -31,8 +31,8 @@
         "MongoDB",
         "EJS"
       ],
-      "pushedAt": "2026-12-10T18:39:22.616Z",
-      "latestSha": "curated-manifest",
+      "pushedAt": "2026-11-27T18:47:20Z",
+      "latestSha": "42e4b84a95669b580adf8a5465d783aaa683d197",
       "summarySource": "curated-override",
       "fde": {
         "tagline": "Full-stack MVC AI music player using browser webcam expression & Namaste gesture detection with Socket.IO AI DJ radio.",
@@ -61,8 +61,8 @@
         "Express",
         "JWT RBAC"
       ],
-      "pushedAt": "2026-12-10T18:39:22.616Z",
-      "latestSha": "curated-manifest",
+      "pushedAt": "2026-12-10T18:36:05Z",
+      "latestSha": "e2c998cbf51b6b4edaea4a191322e194d09b4750",
       "summarySource": "curated-override",
       "fde": {
         "tagline": "Role-based team operations portal unifying task delegation, leave accounting, blockers, KPI metrics, CSV exports, and shared docs.",
@@ -91,7 +91,7 @@
         "GitHub Actions",
         "Groq Llama 3.3"
       ],
-      "pushedAt": "2026-12-10T18:39:22.616Z",
+      "pushedAt": "2026-12-11T16:55:49.140Z",
       "latestSha": "curated-manifest",
       "summarySource": "curated-override",
       "fde": {
@@ -110,7 +110,7 @@
       "category": "featured",
       "rank": 4,
       "repoUrl": "https://github.com/gaurunnati01-dev/MobileApp",
-      "liveUrl": null,
+      "liveUrl": "https://chaudhary-mobile-centre.vercel.app",
       "image": "/images/projects/mobile-app.png",
       "coldStartNote": null,
       "stack": [
@@ -121,8 +121,8 @@
         "React Router v6",
         "Context API"
       ],
-      "pushedAt": "2026-12-10T18:39:22.616Z",
-      "latestSha": "curated-manifest",
+      "pushedAt": "2026-12-10T18:31:05Z",
+      "latestSha": "cb39b0ce8b370120bdcf1ee44d1b6a35ac586080",
       "summarySource": "curated-override",
       "fde": {
         "tagline": "Amazon/Flipkart-inspired marketplace powered by a 194-item live catalog API, India Postal Pincode SLA verification, Lightning Deals, item variant choices, and hero motion scenes.",
@@ -151,8 +151,8 @@
         "cobe",
         "Tailwind CSS v4"
       ],
-      "pushedAt": "2026-12-10T18:39:22.616Z",
-      "latestSha": "curated-manifest",
+      "pushedAt": "2026-12-11T16:54:23Z",
+      "latestSha": "cc9e44b6a2d89be09707afdea75ce6f530a9d685",
       "summarySource": "curated-override",
       "fde": {
         "tagline": "Interactive WebGL astronaut mountain hero with searchable project explorer and detail modals.",
@@ -212,8 +212,8 @@
         "Lenis",
         "Tailwind CSS v4"
       ],
-      "pushedAt": "2026-12-10T17:06:25Z",
-      "latestSha": "644261858b7ff3585253f9819f2e3707a60728b6",
+      "pushedAt": "2026-12-11T16:54:25Z",
+      "latestSha": "1f1ecaeb03360645253d591f887249690314c0fb",
       "summarySource": "curated-override",
       "fde": {
         "tagline": "Multi-section 3D web showcase featuring an orbital sphere hero, GSAP ScrollTrigger pins, and Lenis scrolling.",
@@ -295,7 +295,7 @@
         "Tailwind CSS",
         "HTML5"
       ],
-      "pushedAt": "2026-12-10T18:39:22.616Z",
+      "pushedAt": "2026-12-11T16:55:49.140Z",
       "latestSha": "curated-manifest",
       "summarySource": "curated-override",
       "fde": {
@@ -306,6 +306,29 @@
         "measure": "Archived static study; no automated benchmarks or test suite.",
         "limitations": "Source archived locally outside public GitHub repositories.",
         "deploymentStatus": "PRIVATE / ARCHIVE"
+      }
+    },
+    {
+      "repo": "gaurunnati01-dev/pravaha",
+      "title": "pravaha",
+      "category": "study",
+      "rank": 50,
+      "repoUrl": "https://github.com/gaurunnati01-dev/pravaha",
+      "liveUrl": null,
+      "image": null,
+      "coldStartNote": null,
+      "stack": [],
+      "pushedAt": "2026-12-10T17:51:45Z",
+      "latestSha": "2026-12-10T17:51:45Z",
+      "summarySource": "fallback",
+      "fde": {
+        "tagline": "Repository hosted on GitHub; detailed architectural README pending.",
+        "problem": "Repository hosted on GitHub; detailed architectural README pending.",
+        "constraints": "Public GitHub repository (Web / Software); built under zero-cost open-source/free-tier constraints.",
+        "build": "Implemented in Web / Software and published to GitHub.",
+        "measure": "Runtime benchmarks not yet instrumented in repository README.",
+        "limitations": "Metadata fallback summary used (AI summarization skipped or unavailable); see repository README for details.",
+        "deploymentStatus": "CODE ONLY"
       }
     }
   ]
