@@ -2,6 +2,11 @@ node_modules/
 .next/
 out/
 .env
-.env*.local
+.env.*
+!.env.example
 *.tsbuildinfo
 next-env.d.ts
+docs/
+RUNBOOK.md
+alltime.md
+lock.md

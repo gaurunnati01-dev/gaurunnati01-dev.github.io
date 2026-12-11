@@ -21,18 +21,33 @@ body {
   background-color: var(--bg-canvas);
   color: var(--text-primary);
   font-family: "SF Pro Display", "SF Pro Text", -apple-system, BlinkMacSystemFont,
-    "Inter", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  letter-spacing: -0.011em;
+    Arial, "Comic Sans MS", "Comic Sans", sans-serif;
+  letter-spacing: -0.005em;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   overflow-x: hidden;
 }
 
+h1,
+h2,
+h3,
+h4,
+.font-display {
+  font-family: "SF Pro Display", -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+}
+
+.font-comic {
+  font-family: "Comic Sans MS", "Comic Sans", "SF Pro Display", Arial, sans-serif;
+}
+
+.font-arial {
+  font-family: Arial, "SF Pro Display", sans-serif;
+}
+
 code,
 pre,
 .font-mono {
-  font-family: "SF Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
-    "Liberation Mono", "Courier New", monospace;
+  font-family: "SF Pro Display", Arial, "Comic Sans MS", sans-serif;
 }
 
 @keyframes fadeSlideUp {

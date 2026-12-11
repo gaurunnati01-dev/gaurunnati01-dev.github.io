@@ -57,21 +57,21 @@ export function ProjectCard({
       <div className="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between border-b border-[#1c2333] pb-4">
         <div className="space-y-1.5">
           <div className="flex flex-wrap items-center gap-2">
-            <span className="font-mono text-xs text-slate-500">
-              {String(index + 1).padStart(2, "0")}
+            <span className="font-comic text-xs text-slate-500">
+              #{String(index + 1).padStart(2, "0")}
             </span>
-            <h3 className="text-lg sm:text-xl font-semibold text-white tracking-tight">
+            <h3 className="font-display text-lg sm:text-xl font-semibold text-white tracking-tight">
               {project.title}
             </h3>
             <span
-              className={`font-mono text-[11px] font-semibold px-2 py-0.5 rounded border ${statusStyles(
+              className={`font-comic text-[11px] font-semibold px-2.5 py-0.5 rounded-full border ${statusStyles(
                 fde.deploymentStatus
               )}`}
             >
               {fde.deploymentStatus.toUpperCase()}
             </span>
           </div>
-          <p className="text-sm text-slate-300 leading-relaxed">{fde.tagline}</p>
+          <p className="font-arial text-sm text-slate-300 leading-relaxed">{fde.tagline}</p>
         </div>
 
         <div className="flex flex-col items-start sm:items-end gap-1.5 shrink-0">
@@ -81,7 +81,7 @@ export function ProjectCard({
                 href={project.liveUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 rounded-md border border-emerald-500/40 bg-emerald-500/10 px-3 py-1.5 text-xs font-medium text-emerald-200 hover:bg-emerald-500/20 transition-colors"
+                className="inline-flex items-center gap-1.5 rounded-md border border-emerald-500/40 bg-emerald-500/10 px-3 py-1.5 font-display text-xs font-medium text-emerald-200 hover:bg-emerald-500/20 transition-colors"
               >
                 Live Demo ↗
               </a>
@@ -91,18 +91,18 @@ export function ProjectCard({
                 href={project.repoUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 rounded-md border border-[#2b354b] bg-[#151b26] px-3 py-1.5 text-xs font-medium text-slate-200 hover:border-slate-500 transition-colors"
+                className="inline-flex items-center gap-1.5 rounded-md border border-[#2b354b] bg-[#151b26] px-3 py-1.5 font-display text-xs font-medium text-slate-200 hover:border-slate-500 transition-colors"
               >
                 Source Repo ↗
               </a>
             ) : (
-              <span className="inline-flex items-center rounded-md border border-[#2b354b] bg-[#151b26] px-3 py-1.5 font-mono text-xs text-slate-400">
+              <span className="inline-flex items-center rounded-md border border-[#2b354b] bg-[#151b26] px-3 py-1.5 font-arial text-xs text-slate-400">
                 Archive / Private Source
               </span>
             )}
           </div>
           {isRenderColdStart && (
-            <span className="font-mono text-[10px] text-amber-300/90">
+            <span className="font-arial text-[11px] text-amber-300/90">
               {project.coldStartNote || "First load ~40s (Render free tier)"}
             </span>
           )}
@@ -112,8 +112,8 @@ export function ProjectCard({
       {/* Preserved Height Screenshot Preview */}
       {project.image && (
         <div className="mt-4 overflow-hidden rounded-lg border border-[#1c2333] bg-[#0c0f16]">
-          <div className="flex items-center justify-between border-b border-[#1c2333] px-3 py-1.5 font-mono text-[10px] uppercase tracking-wider text-slate-400">
-            <span>{project.liveUrl ? "Live Deployment Screenshot" : "Homepage Screenshot"}</span>
+          <div className="flex items-center justify-between border-b border-[#1c2333] px-3 py-1.5 font-arial text-[11px] font-medium text-slate-400">
+            <span>{project.liveUrl ? "Live Deployment Preview" : "Homepage Preview"}</span>
             {project.liveUrl && (
               <a
                 href={project.liveUrl}
@@ -137,22 +137,22 @@ export function ProjectCard({
       {/* Concise Scannable Summary (Problem + Key Result) */}
       <div className="mt-4 grid grid-cols-1 md:grid-cols-2 gap-3">
         <div className="rounded-lg border border-[#1c2333] bg-[#0c0f16] p-3.5">
-          <div className="font-mono text-[11px] font-semibold uppercase tracking-wider text-slate-400 mb-1">
+          <div className="font-display text-xs font-semibold text-slate-300 mb-1">
             Problem Solved
           </div>
-          <p className="text-sm text-slate-200 leading-relaxed">{fde.problem}</p>
+          <p className="font-arial text-sm text-slate-200 leading-relaxed">{fde.problem}</p>
         </div>
         <div className="rounded-lg border border-[#1c2333] bg-[#0c0f16] p-3.5">
-          <div className="font-mono text-[11px] font-semibold uppercase tracking-wider text-sky-300 mb-1">
+          <div className="font-display text-xs font-semibold text-sky-300 mb-1">
             Result &amp; Verification
           </div>
-          <p className="text-sm text-slate-200 leading-relaxed">{fde.measure}</p>
+          <p className="font-arial text-sm text-slate-200 leading-relaxed">{fde.measure}</p>
         </div>
       </div>
 
       {/* Expandable Deep Engineering Breakdown (Progressive Disclosure) */}
       <details className="group mt-3 rounded-lg border border-[#1c2333] bg-[#0c0f16]/70">
-        <summary className="flex cursor-pointer list-none items-center justify-between px-3.5 py-2.5 text-xs font-mono uppercase tracking-wider text-slate-300 hover:text-white transition-colors">
+        <summary className="flex cursor-pointer list-none items-center justify-between px-3.5 py-2.5 text-xs font-display font-medium text-slate-300 hover:text-white transition-colors">
           <span>Architecture, Constraints &amp; Known Limitations</span>
           <span className="text-slate-500 group-open:rotate-180 transition-transform">▾</span>
         </summary>
@@ -167,13 +167,13 @@ export function ProjectCard({
               }`}
             >
               <div
-                className={`font-mono text-[11px] font-semibold uppercase tracking-wider mb-1 ${
-                  item.highlight ? "text-amber-300" : "text-slate-400"
+                className={`font-display text-xs font-semibold mb-1 ${
+                  item.highlight ? "text-amber-300" : "text-slate-300"
                 }`}
               >
                 {item.label}
               </div>
-              <p className="text-xs sm:text-sm text-slate-200 leading-relaxed">{item.value}</p>
+              <p className="font-arial text-xs sm:text-sm text-slate-200 leading-relaxed">{item.value}</p>
             </div>
           ))}
         </div>
@@ -185,13 +185,13 @@ export function ProjectCard({
           {project.stack.map((tech) => (
             <span
               key={tech}
-              className="font-mono text-[11px] rounded bg-[#151b26] border border-[#232c3f] px-2 py-0.5 text-slate-300"
+              className="font-comic text-[11px] rounded bg-[#151b26] border border-[#232c3f] px-2.5 py-0.5 text-slate-300"
             >
               {tech}
             </span>
           ))}
         </div>
-        <div className="font-mono text-[11px] text-slate-500 flex items-center gap-2">
+        <div className="font-arial text-[11px] text-slate-500 flex items-center gap-2">
           <span>{sourceLabel(project.summarySource)}</span>
           <span>·</span>
           <span>{formatCommitRef(project.latestSha)}</span>

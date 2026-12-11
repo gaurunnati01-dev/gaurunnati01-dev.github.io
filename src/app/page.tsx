@@ -41,7 +41,7 @@ const EXPERIENCE = [
   {
     period: "Aug. 2025 – Oct. 2026",
     role: "Full-Stack Intern",
-    org: "Moutups · Bangalore, India (Remote)",
+    org: "Moutups · Bangalore, India",
     status: "COMPLETED",
     bullets: [
       "Built and maintained 5+ responsive UI components and features for B2B and B2C portals using React and React Native.",
@@ -79,16 +79,16 @@ export default function HomePage() {
       <header className="sticky top-0 z-30 -mx-4 sm:-mx-6 lg:-mx-8 px-4 sm:px-6 lg:px-8 py-3.5 bg-[#090b10]/90 backdrop-blur border-b border-[#1c2333]">
         <div className="mx-auto max-w-5xl flex flex-wrap items-center justify-between gap-3">
           <div className="flex items-center gap-3">
-            <span className="font-semibold text-white tracking-tight">
+            <span className="font-display font-semibold text-white tracking-tight">
               Unnati Gaur
             </span>
-            <span className="hidden sm:inline-flex items-center gap-1.5 font-mono text-[11px] rounded-full border border-emerald-500/30 bg-emerald-500/10 px-2.5 py-0.5 text-emerald-300">
+            <span className="hidden sm:inline-flex items-center gap-1.5 font-comic text-[11px] rounded-full border border-emerald-500/30 bg-emerald-500/10 px-2.5 py-0.5 text-emerald-300">
               <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
-              GITHUB PAGES · CI DEPLOYED
+              GitHub Pages · CI Deployed
             </span>
           </div>
 
-          <nav className="flex flex-wrap items-center gap-4 text-xs sm:text-sm text-slate-300">
+          <nav className="flex flex-wrap items-center gap-4 text-xs sm:text-sm text-slate-300 font-arial">
             <a href="#projects" className="hover:text-white transition-colors">
               Projects
             </a>
@@ -105,7 +105,7 @@ export default function HomePage() {
               href="https://github.com/gaurunnati01-dev"
               target="_blank"
               rel="noopener noreferrer"
-              className="rounded border border-[#2b354b] bg-[#10141d] px-2.5 py-1 font-mono text-xs text-slate-200 hover:border-slate-500"
+              className="rounded border border-[#2b354b] bg-[#10141d] px-2.5 py-1 font-display text-xs text-slate-200 hover:border-slate-500"
             >
               GitHub ↗
             </a>
@@ -116,26 +116,26 @@ export default function HomePage() {
       <main className="py-10 sm:py-14 space-y-16">
         {/* Hero / Role Positioning */}
         <section className="space-y-6">
-          <div className="flex flex-wrap gap-2 font-mono text-xs">
+          <div className="flex flex-wrap gap-2 font-comic text-xs">
             <span className="rounded border border-[#2b354b] bg-[#10141d] px-2.5 py-1 text-purple-300">
-              SDE / SOFTWARE ENGINEER
+              SDE / Software Engineer
             </span>
             <span className="rounded border border-[#2b354b] bg-[#10141d] px-2.5 py-1 text-sky-300">
-              FULLSTACK DEVELOPER
+              Fullstack Developer
             </span>
             <span className="rounded border border-[#2b354b] bg-[#10141d] px-2.5 py-1 text-emerald-300">
-              AI ENGINEER
+              AI Engineer
             </span>
             <span className="rounded border border-[#2b354b] bg-[#10141d] px-2.5 py-1 text-amber-300">
-              FORWARD DEPLOYED ENGINEER (FDE)
+              Forward Deployed Engineer (FDE)
             </span>
           </div>
 
           <div className="space-y-3">
-            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-white leading-[1.15]">
+            <h1 className="font-display text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-white leading-[1.15]">
               I build fullstack &amp; AI systems that survive outside localhost.
             </h1>
-            <p className="max-w-3xl text-base sm:text-lg text-slate-300 leading-relaxed">
+            <p className="max-w-3xl font-arial text-base sm:text-lg text-slate-300 leading-relaxed">
               B.Tech CSE &apos;26 graduate &amp; former Full-Stack Intern at Moutups (completed), targeting full-time <strong className="text-white font-medium">SDE</strong>, <strong className="text-white font-medium">Fullstack Developer</strong>, <strong className="text-white font-medium">AI Engineer</strong>, and <strong className="text-white font-medium">FDE</strong> roles. Static-first Next.js portfolio pairing curated engineering write-ups with automated GitHub REST metadata ingestion, schema-checked fallbacks, and live deployments.
             </p>
           </div>
@@ -143,38 +143,38 @@ export default function HomePage() {
           {/* 3-Role Signal Grid */}
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
             <div className="rounded-lg border border-[#21293a] bg-[#10141d] p-4">
-              <div className="font-mono text-xs text-sky-300 mb-1">SDE &amp; FULLSTACK SYSTEMS</div>
-              <p className="text-sm text-slate-300">
+              <div className="font-display font-semibold text-xs text-sky-300 mb-1">SDE &amp; Fullstack Systems</div>
+              <p className="font-arial text-sm text-slate-300">
                 React/Next.js, Node/Express &amp; Python APIs, JWT auth, RBAC permissions, and relational data flows.
               </p>
             </div>
             <div className="rounded-lg border border-[#21293a] bg-[#10141d] p-4">
-              <div className="font-mono text-xs text-emerald-300 mb-1">AI &amp; VISION ENGINEERING</div>
-              <p className="text-sm text-slate-300">
+              <div className="font-display font-semibold text-xs text-emerald-300 mb-1">AI &amp; Vision Engineering</div>
+              <p className="font-arial text-sm text-slate-300">
                 On-device face-api.js inference, Socket.IO AI companions, and rate-limit-safe CI summarization.
               </p>
             </div>
             <div className="rounded-lg border border-[#21293a] bg-[#10141d] p-4">
-              <div className="font-mono text-xs text-amber-300 mb-1">FDE &amp; OPERATIONAL RIGOR</div>
-              <p className="text-sm text-slate-300">
+              <div className="font-display font-semibold text-xs text-amber-300 mb-1">FDE &amp; Operational Rigor</div>
+              <p className="font-arial text-sm text-slate-300">
                 Smoke gates, integration tests (19/19 Jest + 5/5 node --test), honest limits, and zero client secrets.
               </p>
             </div>
           </div>
 
           {/* Honest Reconciled Sync Telemetry */}
-          <div className="flex flex-wrap items-center gap-x-5 gap-y-2 rounded-lg border border-[#1c2333] bg-[#0c0f16] px-4 py-2.5 font-mono text-xs text-slate-400">
-            <span>LAST SYNC: {syncDate}</span>
-            <span>FEATURED: {featuredProjects.length}</span>
-            <span>UI STUDIES: {uiStudyProjects.length}</span>
-            <span>LIVE APPS: {liveCount}</span>
-            <span>PUBLIC API SYNCED: {payload.metrics.reposScanned}</span>
-            <span>CURATED: {curatedOnlyCount}</span>
+          <div className="flex flex-wrap items-center gap-x-5 gap-y-2 rounded-lg border border-[#1c2333] bg-[#0c0f16] px-4 py-2.5 font-arial text-xs text-slate-400">
+            <span>Last Sync: {syncDate}</span>
+            <span>Featured: {featuredProjects.length}</span>
+            <span>UI Studies: {uiStudyProjects.length}</span>
+            <span>Live Apps: {liveCount}</span>
+            <span>Public API Synced: {payload.metrics.reposScanned}</span>
+            <span>Curated: {curatedOnlyCount}</span>
             <span>
-              AI MODE:{" "}
+              AI Mode:{" "}
               {payload.metrics.groqCalls > 0
-                ? `${payload.metrics.groqCalls} GROQ LLAMA-3.3`
-                : "DETERMINISTIC FALLBACK"}
+                ? `${payload.metrics.groqCalls} Groq Llama-3.3`
+                : "Deterministic Fallback"}
             </span>
           </div>
         </section>
@@ -183,15 +183,15 @@ export default function HomePage() {
         <section id="projects" className="scroll-mt-20 space-y-6">
           <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-2 border-b border-[#1c2333] pb-4">
             <div>
-              <h2 className="text-2xl font-bold text-white tracking-tight">
+              <h2 className="font-display text-2xl font-bold text-white tracking-tight">
                 Featured Engineering Projects ({featuredProjects.length})
               </h2>
-              <p className="text-sm text-slate-400 mt-1">
+              <p className="font-arial text-sm text-slate-400 mt-1">
                 Problem and measured outcome upfront; expand any card for architecture, auth, constraints, and trade-offs.
               </p>
             </div>
-            <span className="font-mono text-xs text-slate-500">
-              SOURCE: data/projects.json
+            <span className="font-comic text-xs text-slate-500">
+              Source: data/projects.json
             </span>
           </div>
 
@@ -215,10 +215,10 @@ export default function HomePage() {
                     Interactive Three.js portfolios, GSAP scroll choreography clones, and editorial responsive layouts (expand to inspect).
                   </p>
                 </div>
-                <span className="font-mono text-xs text-sky-300 shrink-0 group-open:hidden">
+                <span className="font-comic text-xs text-sky-300 shrink-0 group-open:hidden">
                   Expand {uiStudyProjects.length} studies ▾
                 </span>
-                <span className="font-mono text-xs text-slate-400 shrink-0 hidden group-open:inline">
+                <span className="font-comic text-xs text-slate-400 shrink-0 hidden group-open:inline">
                   Collapse ▴
                 </span>
               </summary>
@@ -234,10 +234,10 @@ export default function HomePage() {
         {/* FDE Operating Loop */}
         <section id="operating-loop" className="scroll-mt-20 space-y-5">
           <div className="border-b border-[#1c2333] pb-4">
-            <h2 className="text-2xl font-bold text-white tracking-tight">
+            <h2 className="font-display text-2xl font-bold text-white tracking-tight">
               How I Operate — The FDE Loop
             </h2>
-            <p className="text-sm text-slate-400 mt-1">
+            <p className="font-arial text-sm text-slate-400 mt-1">
               Engineering systems end-to-end from discovery to production observation and honest trade-off tracking.
             </p>
           </div>
@@ -248,10 +248,10 @@ export default function HomePage() {
                 key={item.step}
                 className="rounded-lg border border-[#21293a] bg-[#10141d] p-4 space-y-1.5"
               >
-                <div className="font-mono text-xs font-semibold text-sky-300">
+                <div className="font-display text-xs font-semibold text-sky-300">
                   {item.step}
                 </div>
-                <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                <p className="font-arial text-xs sm:text-sm text-slate-300 leading-relaxed">
                   {item.detail}
                 </p>
               </div>
@@ -262,7 +262,7 @@ export default function HomePage() {
         {/* Experience Strip */}
         <section id="experience" className="scroll-mt-20 space-y-5">
           <div className="border-b border-[#1c2333] pb-4">
-            <h2 className="text-2xl font-bold text-white tracking-tight">
+            <h2 className="font-display text-2xl font-bold text-white tracking-tight">
               Experience &amp; Education
             </h2>
           </div>
@@ -275,19 +275,19 @@ export default function HomePage() {
               >
                 <div className="flex items-start justify-between gap-2">
                   <div>
-                    <div className="font-mono text-xs text-slate-400">
+                    <div className="font-arial text-xs text-slate-400">
                       {item.period}
                     </div>
-                    <h3 className="text-base font-semibold text-white mt-0.5">
+                    <h3 className="font-display text-base font-semibold text-white mt-0.5">
                       {item.role}
                     </h3>
-                    <div className="text-sm text-sky-300">{item.org}</div>
+                    <div className="font-arial text-sm text-sky-300">{item.org}</div>
                   </div>
-                  <span className="font-mono text-[11px] rounded border border-slate-500/40 bg-slate-500/10 px-2 py-0.5 text-slate-300">
+                  <span className="font-comic text-[11px] rounded border border-slate-500/40 bg-slate-500/10 px-2 py-0.5 text-slate-300">
                     {item.status}
                   </span>
                 </div>
-                <ul className="space-y-1.5 text-sm text-slate-300 list-disc pl-4">
+                <ul className="space-y-1.5 font-arial text-sm text-slate-300 list-disc pl-4">
                   {item.bullets.map((bullet) => (
                     <li key={bullet}>{bullet}</li>
                   ))}
@@ -304,9 +304,9 @@ export default function HomePage() {
         >
           <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
             <div className="space-y-1">
-              <h2 className="text-xl font-bold text-white">Get in Touch</h2>
-              <p className="text-sm text-slate-300">
-                Open to full-time SDE, Fullstack Developer, AI Engineer &amp; Forward Deployed Engineer (FDE) roles · Completed Full-Stack Internship (Moutups) · Available immediately (no notice period) · Aligarh, UP · Open to remote &amp; relocation (Bangalore / pan-India).
+              <h2 className="font-display text-xl font-bold text-white">Get in Touch</h2>
+              <p className="font-arial text-sm text-slate-300">
+                Open to full-time SDE, Fullstack Developer, AI Engineer &amp; Forward Deployed Engineer (FDE) roles · Completed Full-Stack Internship (Moutups) · Available immediately (no notice period) · Aligarh, UP · Open to relocation (Bangalore / pan-India).
               </p>
             </div>
             <div className="flex flex-wrap gap-2.5 text-xs sm:text-sm shrink-0">
@@ -342,16 +342,9 @@ export default function HomePage() {
             </div>
           </div>
 
-          <div className="border-t border-[#1c2333] pt-3 flex flex-wrap items-center justify-between gap-2 font-mono text-xs text-slate-500">
+          <div className="border-t border-[#1c2333] pt-3 flex flex-wrap items-center justify-between gap-2 font-arial text-xs text-slate-500">
             <span>Unnati Gaur · Next.js Static Export + GitHub Actions</span>
-            <a
-              href="https://github.com/gaurunnati01-dev/gaurunnati01-dev.github.io/blob/main/RUNBOOK.md"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="hover:text-slate-300 transition-colors"
-            >
-              Operational Runbook (RUNBOOK.md) ↗
-            </a>
+            <span className="font-comic text-slate-400">SF Pro Display · Comic Sans · Arial</span>
           </div>
         </footer>
       </main>

@@ -65,17 +65,17 @@
       "category": "featured",
       "rank": 4,
       "repoUrl": "https://github.com/gaurunnati01-dev/MobileApp",
-      "liveUrl": null,
+      "liveUrl": "https://ugaur.vercel.app/",
       "image": "/images/projects/mobile-app.png",
-      "stack": ["React 18", "DummyJSON API", "Postal Pincode API", "Material UI v5", "React Router v6", "Context API"],
+      "stack": ["React 18", "DummyJSON API", "Postal Pincode API", "Payment Gateway", "Material UI v5", "Context API"],
       "fde": {
-        "tagline": "Amazon/Flipkart-inspired marketplace powered by a 194-item live catalog API, India Postal Pincode SLA verification, Lightning Deals, item variant choices, and hero motion scenes.",
-        "problem": "Delivers full multi-department product discovery, item variant selection (Storage/Size/Color), side-by-side spec comparison, live postal delivery verification, and multi-step checkout.",
-        "constraints": "Zero-cost client-side SPA ready for Vercel deployment under project name `u-gaur`, combining live DummyJSON + Postal Pincode REST APIs with offline seed fallback and persistent localStorage cart/orders.",
-        "build": "Rebuilt into U-GAUR with SF Pro Display typography, Amazon/Flipkart header + scoped search autocomplete, Flipkart category rail, Lightning Deals + Quad Bento grid, Pond Ripple + Photo Trail + 3D Book Flip hero scenes, Wishlist/Orders drawers, and 3-step checkout.",
-        "measure": "Production React build compiles with 0 errors and 0 lint warnings; hydrates up to 194 products across 24 categories with offline fallback.",
-        "limitations": "Checkout/order persistence uses browser localStorage rather than an attached payment gateway or managed backend database; awaiting new Vercel project alias `u-gaur`.",
-        "deploymentStatus": "CODE ONLY"
+        "tagline": "Amazon/Flipkart-inspired marketplace powered by a 194-item live catalog API, India Postal Pincode SLA verification, Lightning Deals, variant choices, and an interactive Payment Gateway.",
+        "problem": "Delivers full multi-department product discovery, item variant selection (Storage/Size/Color), side-by-side spec comparison, live postal delivery verification, and end-to-end payment gateway checkout.",
+        "constraints": "Zero-cost client-side SPA deployed live on Vercel (ugaur.vercel.app), combining live DummyJSON + Postal Pincode + free QR Server APIs with offline fallback and idempotent localStorage order persistence.",
+        "build": "Rebuilt into U-GAUR with SF Pro Display typography, scoped search autocomplete, Flipkart category rail, Lightning Deals, Pond Ripple + Photo Trail + 3D Book Flip scenes, and a sandboxed Payment Gateway (UPI QR Intent, Luhn-validated Card/RuPay, Netbanking, 3DS OTP & failure/retry idempotency, GST Invoice, and live Order Tracking).",
+        "measure": "Production React build compiles with 0 errors; hydrates up to 194 products across 24 categories with offline fallback and serves live at ugaur.vercel.app.",
+        "limitations": "Checkout payment processing and order persistence run in a sandboxed client-side gateway & browser localStorage rather than a live merchant bank settlement backend.",
+        "deploymentStatus": "LIVE"
       }
     },
     {
