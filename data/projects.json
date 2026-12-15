@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T17:40:42.201Z",
+  "generatedAt": "2026-12-15T00:12:26.278Z",
   "owner": "gaurunnati01-dev",
   "metrics": {
     "reposScanned": 9,
@@ -9,7 +9,7 @@
     "fallbacks": 9,
     "lastFallbackReason": "http_404:model_not_found",
     "githubApiAvailable": true,
-    "durationMs": 4741
+    "durationMs": 8469
   },
   "projects": [
     {
@@ -91,7 +91,7 @@
         "GitHub Actions",
         "Groq Llama 3.3"
       ],
-      "pushedAt": "2026-12-11T17:40:42.201Z",
+      "pushedAt": "2026-12-15T00:12:26.278Z",
       "latestSha": "curated-manifest",
       "summarySource": "curated-override",
       "fde": {
@@ -121,8 +121,8 @@
         "Material UI v5",
         "Context API"
       ],
-      "pushedAt": "2026-12-11T17:37:43Z",
-      "latestSha": "c8311911d9a818709ba7f30dd76e3ec8ad88dbd3",
+      "pushedAt": "2026-12-12T09:01:28Z",
+      "latestSha": "2bd5129dd82266fe16db178348b542af1a47c04f",
       "summarySource": "curated-override",
       "fde": {
         "tagline": "Amazon/Flipkart-inspired marketplace powered by a 194-item live catalog API, India Postal Pincode SLA verification, Lightning Deals, variant choices, and an interactive Payment Gateway.",
@@ -295,7 +295,7 @@
         "Tailwind CSS",
         "HTML5"
       ],
-      "pushedAt": "2026-12-11T17:40:42.201Z",
+      "pushedAt": "2026-12-15T00:12:26.278Z",
       "latestSha": "curated-manifest",
       "summarySource": "curated-override",
       "fde": {
