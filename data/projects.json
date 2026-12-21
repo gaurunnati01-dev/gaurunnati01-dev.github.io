@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T00:12:26.278Z",
+  "generatedAt": "2026-12-21T13:59:32.029Z",
   "owner": "gaurunnati01-dev",
   "metrics": {
     "reposScanned": 9,
@@ -9,7 +9,7 @@
     "fallbacks": 9,
     "lastFallbackReason": "http_404:model_not_found",
     "githubApiAvailable": true,
-    "durationMs": 8469
+    "durationMs": 7593
   },
   "projects": [
     {
@@ -91,7 +91,7 @@
         "GitHub Actions",
         "Groq Llama 3.3"
       ],
-      "pushedAt": "2026-12-15T00:12:26.278Z",
+      "pushedAt": "2026-12-21T13:59:32.029Z",
       "latestSha": "curated-manifest",
       "summarySource": "curated-override",
       "fde": {
@@ -295,7 +295,7 @@
         "Tailwind CSS",
         "HTML5"
       ],
-      "pushedAt": "2026-12-15T00:12:26.278Z",
+      "pushedAt": "2026-12-21T13:59:32.029Z",
       "latestSha": "curated-manifest",
       "summarySource": "curated-override",
       "fde": {
